@@ -1,0 +1,4 @@
+# INTRODUCTION
+Excavation in general term is the process of removing soil, ore or any bulk material from its original place, by digging, cutting and scooping or a combination of them and loading it. 
+The term Excavation Bot implies the application of state of the art in robot motion control for automating excavating machinery, so that such a machine can accomplish excavation tasks by itself and without the continuous supervision and intervention of an operator.
+Automation of excavation process is essential in many fields.For example, in mining for more productivity,safety of workers and more efficiency an automated system is desirable,in remote places like moon an automated excavating device is required to collect the samples.

@@ -2,3 +2,32 @@
 Excavation in general term is the process of removing soil, ore or any bulk material from its original place, by digging, cutting and scooping or a combination of them and loading it. 
 The term Excavation Bot implies the application of state of the art in robot motion control for automating excavating machinery, so that such a machine can accomplish excavation tasks by itself and without the continuous supervision and intervention of an operator.
 Automation of excavation process is essential in many fields.For example, in mining for more productivity,safety of workers and more efficiency an automated system is desirable,in remote places like moon an automated excavating device is required to collect the samples.
+
+#  EXISTING SOLUTIONS
+
+## 1.Self Driving Bulldozers
+Self driving bulldozers are built by a company called Built Robotics.
+Built Robotics is headquartered in Dogpatch in San Francisco where robotic construction material is refined and tested.  These self driving bulldozers offer a tailor made and highly efficient automation concept for excavation. Operators can program the size of hole needed for digging and then allow the vehicle do all the work.
+
+![](https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg)
+
+## 2.Robotic Excavator
+ Robotic Excavator manufactured by Autonomous Solutions is the     foundation of nearly any mining operation and perform multiple heavy lifting tasks. Mechanical shovels equipped with vehicle automation technology can operate in unsafe areas.
+
+![](http://www.dfab.ch/wp-content/uploads/2016/05/m545_unmanned-e1462397348700.jpg)
+
+## 3.Articulated Dump Trucks(ADT)
+Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling components manufactured by Autonomous Solutions. With automation technology, ADT operators can experience dramatic improvements in mine safety and load haulage productivity.
+
+![](https://www.l-lynch.com/images/B30e-articulated-dump-truck-large.jpg)
+
+## 4. Bulldozers
+Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.
+
+![](http://meconstructionnews.com/wp-content/uploads/2018/05/Shantui-bulldozer.jpg)
+
+## 5.Mars Curiosity Robot
+The rover will analyse samples scooped from the soil and drilled from rocks. The record of the planet's climate and geology is essentially "written in the rocks and soil" -- in their formation, structure, and chemical composition. The rover's onboard laboratory will study rocks, soils, and the local geologic setting in order to detect chemical building blocks of life (e.g., forms of carbon) on Mars and will assess what the Martian environment was like in the past.
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
+

@@ -15,11 +15,14 @@ Built Robotics is headquartered in Dogpatch in San Francisco where robotic const
 Robotic Excavator manufactured by Autonomous Solutions is the foundation of nearly any mining operation and perform multiple heavy lifting tasks. Mechanical shovels equipped with vehicle automation technology can operate in unsafe areas.
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg)
+  Fig 2 Robotic Excavator
 
 ## 3.Articulated Dump Trucks(ADT)
 Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling components manufactured by Autonomous Solutions. With automation technology, ADT operators can experience dramatic improvements in mine safety and load haulage productivity.
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg)
+  Fig 3 Articulated Dump Trucks
+
 ## 4. Robotic Dozers
 Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.
 
@@ -30,13 +33,13 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
 
- ###                                  # Table 1 Information Collected by various Resources
+ ###                                  Table 1 Information Collected by Various Resources
 
 | Sl.No. | Electronics | Mechanical | Mechanism or Working Principle Identified | Links |
 | ------ | ----------- | ---------- | ----------------------------------------- | ----- |    
 | 1      | Remote Control Board | Gears      | Controls the moving parts and allows smooth motion of the vehicle. |   https://www.youtube.com/watch?v=sX0TLCB8mkg |
-| 2      |  | Motors  | Drives the device and helps in rotation of wheels and digger and conveyor belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
-| 3      |  | Treads and Tracks | Help in moving the collected soil| https://www.youtube.com/watch?v=sX0TLCB8mkg |
+| 2      |  | Motors  | Drives the device and helps in rotation of wheels and digger and conveyor. belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
+| 3      |  | Treads and Tracks | Helps in moving the collected soil| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 4      | Rechargeable Battery |  | Just as the name suggests it helps in recharging the battery| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 5      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
  

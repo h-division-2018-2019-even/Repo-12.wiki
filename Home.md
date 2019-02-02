@@ -31,3 +31,9 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
 
+
+| Sl.No. | Electronics | Mechanical | Mechanism or working Principle Identified | Links |
+| ------ | ----------- | ---------- | ----------------------------------------- | ----- |    
+| 1      | DC Motor    | Gears      |                                           |   https://www.youtube.com/watch?v=sX0TLCB8mkg    |
+
+

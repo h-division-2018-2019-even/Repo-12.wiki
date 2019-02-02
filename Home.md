@@ -35,9 +35,12 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
 | Sl.No. | Electronics | Mechanical | Mechanism or Working Principle Identified | Links |
 | ------ | ----------- | ---------- | ----------------------------------------- | ----- |    
 | 1      | Remote Control Board | Gears      | Controls the moving parts and allows smooth motion of the vehicle. |   https://www.youtube.com/watch?v=sX0TLCB8mkg |
-| 2      |  | DC Motors  | Drives the device and helps in rotation of wheels and digger and conveyer belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
+| 2      |  | Motors  | Drives the device and helps in rotation of wheels and digger and conveyor belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 3      |  | Treads and Tracks | Help in moving the collected soil| https://www.youtube.com/watch?v=sX0TLCB8mkg |
-| 4      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
-| 5      |  | Rechargable Battery |
+| 4      | Rechargeable Battery |  | Just as the name suggests it helps in recharging the battery| https://www.youtube.com/watch?v=sX0TLCB8mkg |
+| 5      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
+ 
+## Remote Control Board
+ 
 
 

@@ -12,19 +12,18 @@ Built Robotics is headquartered in Dogpatch in San Francisco where robotic const
 ![](https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg)
 
 ## 2.Robotic Excavator
- Robotic Excavator manufactured by Autonomous Solutions is the     foundation of nearly any mining operation and perform multiple heavy lifting tasks. Mechanical shovels equipped with vehicle automation technology can operate in unsafe areas.
+Robotic Excavator manufactured by Autonomous Solutions is the foundation of nearly any mining operation and perform multiple heavy lifting tasks. Mechanical shovels equipped with vehicle automation technology can operate in unsafe areas.
 
-![](http://www.dfab.ch/wp-content/uploads/2016/05/m545_unmanned-e1462397348700.jpg)
+![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg)
 
 ## 3.Articulated Dump Trucks(ADT)
 Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling components manufactured by Autonomous Solutions. With automation technology, ADT operators can experience dramatic improvements in mine safety and load haulage productivity.
 
-![](https://www.l-lynch.com/images/B30e-articulated-dump-truck-large.jpg)
-
-## 4. Bulldozers
+![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg)
+## 4. Robotic Dozers
 Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.
 
-![](http://meconstructionnews.com/wp-content/uploads/2018/05/Shantui-bulldozer.jpg)
+![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg)
 
 ## 5.Mars Curiosity Robot
 The rover will analyse samples scooped from the soil and drilled from rocks. The record of the planet's climate and geology is essentially "written in the rocks and soil" -- in their formation, structure, and chemical composition. The rover's onboard laboratory will study rocks, soils, and the local geologic setting in order to detect chemical building blocks of life (e.g., forms of carbon) on Mars and will assess what the Martian environment was like in the past.

@@ -1,3 +1,11 @@
+# Designers
+ 1. Aditya Kattimani
+ 2. Amit Patil
+ 3. Amogh Shetty
+ 4. Raj Jain
+
+# Client : Madhu Asundi
+
 # INTRODUCTION
 Excavation in general term is the process of removing soil, ore or any bulk material from its original place, by digging, cutting and scooping or a combination of them and loading it. 
 The term Excavation Bot implies the application of state of the art in robot motion control for automating excavating machinery, so that such a machine can accomplish excavation tasks by itself and without the continuous supervision and intervention of an operator.
@@ -77,20 +85,23 @@ https://www.youtube.com/watch?v=sX0TLCB8mkg
 5. Bucket Wheel Excavator
 
 
-https://www.youtube.com/watch?v=KG42OC2eXrE
+
+https://www.youtube.com/watch?v=gpEjF8zvCXg
 
  ###                                  Table 1 Information Collected by Various Resources
 
 | Sl.No. | Electronics | Mechanical | Mechanism or Working Principle Identified | Links |
 | ------ | ----------- | ---------- | ----------------------------------------- | ----- |    
-| 1      | Remote Control Board | Gears      | Controls the moving parts and allows smooth motion of the vehicle. |   https://www.youtube.com/watch?v=sX0TLCB8mkg |
+| 1      | Remote Control Board | Gears      | Remote Control Board Controls the moving parts and Gears allows smooth motion of the conveyer. |   https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 2      |  | Motors  | Drives the device and helps in rotation of wheels and digger and conveyor belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 3      |  | Treads and Tracks | Helps in moving the collected soil| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 4      | Rechargeable Battery |  | Just as the name suggests it helps in recharging the battery| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 5      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
-| 6      |     | DC Gear Motor | 
+| 6      |     | DC Gear Motor | It is used to reduce speed and increase torque | https://www.youtube.com/watch?v=KG42OC2eXrE https://electronics.stackexchange.com/questions/97477/difference-between-a-dc-motor-and-gear-motor |
  
 ## Remote Control Board
+
+
 ![](https://3.imimg.com/data3/VP/VK/MY-6366772/remote-control-for-home-appliances-500x500.jpg)
 > Fig 9 REMOTE CONTROL BOARD
 
@@ -113,7 +124,17 @@ https://www.youtube.com/watch?v=KG42OC2eXrE
 ![](https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg)
 > Fig 14 CONNECTORS AND CABLES
 
+# Existing Market Solutions
 
+1. This is a Remote Control Bulldozer Crane. 
 
+https://www.amazon.in/TEENA-EXPORTS-IMPORTS-Bulldozer-Multicolour/dp/B0759RT8PD/ref=sr_1_2?s=toys&ie=UTF8&qid=1549208304&sr=1-2&keywords=remote+control+bulldozer+truck
 
+2. Excavator Bulldozer with Remote Conrol
 
+  
+https://www.amazon.in/Best-Choice-Products-27MHz-Excavator/dp/B01MTRZQAU/ref=sr_1_6?s=toys&ie=UTF8&qid=1549208304&sr=1-6&keywords=remote+control+bulldozer+truck
+
+3. This is a 360 degree full revolveable Remote Control Excavator with lights and sound.
+
+https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077TQTVWS/ref=sr_1_13?s=toys&ie=UTF8&qid=1549208304&sr=1-13&keywords=remote+control+bulldozer+truck

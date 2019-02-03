@@ -37,6 +37,39 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
  > Fig 5 MARS CURIOSITY ROBOT
 
+###  DIY PROJECTS
+1. Bot2karot: The Gardener Robot
+
+ It is the first gardening robot.It is remotely controlled by smartphone to grow a vegetable garden.
+
+ ![](https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-bot2karot-robot.jpg?itok=n6ku5Ifr)
+> Fig 6 BOT2KAROT 
+
+https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
+
+
+2. Remote controlled excavator
+
+ This excavator works with hacked servos that  spin indefinitely. These servos are connected to wooddrillbit thats running in an Aluminium drill.
+
+![](https://cdn.instructables.com/F3L/7CF2/HKBFBHNG/F3L7CF2HKBFBHNG.LARGE.jpg?auto=webp&width=933)
+> Fig 7 REMOTE CONTROLLED BOT
+
+https://www.instructables.com/id/Remote-controlled-excavator/
+
+3. Excavator with Syringe Hydraulics
+
+Excavators are heavy construction equipment consisting of boom, stick, bucket and cab on a rotating platform known as the "house".
+
+![](https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg) 
+
+> Fig 8 EXCAVATOR WITH SYRINGE HYDRAULICS
+ 
+
+https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
+ 
+
+
 
 
  ###                                  Table 1 Information Collected by Various Resources
@@ -51,24 +84,24 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
  
 ## Remote Control Board
 ![](https://3.imimg.com/data3/VP/VK/MY-6366772/remote-control-for-home-appliances-500x500.jpg)
-> Fig 6 REMOTE CONTROL BOARD
+> Fig 9 REMOTE CONTROL BOARD
 
 ## Gears 
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
-> Fig 7 GEARS
+> Fig 10 GEARS
  ## Motor
 ![](https://media.rs-online.com/t_large/F5366046-01.jpg)
-> Fig 8 MOTOR 
+> Fig 11 MOTOR 
 ## Tracks and Treads
 ![](http://www.robotcombat.com/images/store_tracks6_lg.jpg)
-> Fig 9 TRACKS AND TREADS
+> Fig 12 TRACKS AND TREADS
 
 ## Rechargeable Battery
 ![](https://media.rs-online.com/t_large/F6660370-01.jpg)
-> Fig 10 RECHARGEABLE BATTERY
+> Fig 13 RECHARGEABLE BATTERY
 ## Connectors and Cables
 ![](https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg)
-> Fig 11 CONNECTORS AND CABLES
+> Fig 14 CONNECTORS AND CABLES
 
 
 

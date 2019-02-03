@@ -37,6 +37,8 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
  > Fig 5 MARS CURIOSITY ROBOT
 
+
+
  ###                                  Table 1 Information Collected by Various Resources
 
 | Sl.No. | Electronics | Mechanical | Mechanism or Working Principle Identified | Links |

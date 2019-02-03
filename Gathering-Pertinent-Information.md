@@ -150,6 +150,6 @@ https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 [3] 
 [4] https://www.asirobots.com/products/excavator/
 [5] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg
-[6] 
+[6] https://www.asirobots.com/products/dozer/
 [7] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg
-[8] https://www.asirobots.com/wp-content/uploads/pages/mining/MiningPage_02.jpg
+[8] 

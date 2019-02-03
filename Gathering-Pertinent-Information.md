@@ -48,9 +48,9 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
 ###  DIY PROJECTS
 1. Bot2karot: The Gardener Robot
 
- It is the first gardening robot.It is remotely controlled by smartphone to grow a vegetable garden.
+ It is the first gardening robot.It is remotely controlled by smartphone to grow a vegetable garden.[12]
 
- ![](https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-bot2karot-robot.jpg?itok=n6ku5Ifr)
+ ![](https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-bot2karot-robot.jpg?itok=n6ku5Ifr)[13]
 > Fig 6 BOT2KAROT 
 
 https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
@@ -58,32 +58,31 @@ https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
 
 2. Remote controlled excavator
 
- This excavator works with hacked servos that  spin indefinitely. These servos are connected to wooddrillbit thats running in an Aluminium drill.
+ This excavator works with hacked servos that  spin indefinitely. These servos are connected to wooddrillbit thats running in an Aluminium drill.[14]
 
 ![](https://cdn.instructables.com/F3L/7CF2/HKBFBHNG/F3L7CF2HKBFBHNG.LARGE.jpg?auto=webp&width=933)
-> Fig 7 REMOTE CONTROLLED BOT
+> Fig 7 REMOTE CONTROLLED BOT[15]
 
 https://www.instructables.com/id/Remote-controlled-excavator/
 
 3. Excavator with Syringe Hydraulics
 
-Excavators are heavy construction equipment consisting of boom, stick, bucket and cab on a rotating platform known as the "house".
+Excavators are heavy construction equipment consisting of boom, stick, bucket and cab on a rotating platform known as the "house".[16]
 
 ![](https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg) 
 
-> Fig 8 EXCAVATOR WITH SYRINGE HYDRAULICS
+> Fig 8 EXCAVATOR WITH SYRINGE HYDRAULICS[17]
  
 
 https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
 
 4. Bucket Chain Excavator
 
-This is a Remote Control Bucket Wheel Excavator made with help of a cardboard.
+This is a Remote Control Bucket Wheel Excavator made with help of a cardboard.[18]
 
 https://www.youtube.com/watch?v=sX0TLCB8mkg
 
 5. Bucket Wheel Excavator
-
 
 
 https://www.youtube.com/watch?v=gpEjF8zvCXg
@@ -156,3 +155,11 @@ https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 [9] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg
 [10]
 [11] https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg
+[12] https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
+[13] https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-bot2karot-robot.jpg?itok=n6ku5Ifr
+[14] https://www.instructables.com/id/Remote-controlled-excavator/
+[15] https://cdn.instructables.com/F3L/7CF2/HKBFBHNG/F3L7CF2HKBFBHNG.LARGE.jpg?auto=webp&width=933
+[16] https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
+[17] https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg
+[18] https://www.youtube.com/watch?v=sX0TLCB8mkg
+[19] 

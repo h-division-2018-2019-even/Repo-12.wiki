@@ -40,7 +40,7 @@ Bulldozers perform some of the most gruelling earth moving tasks. Equipped with 
  >  Fig 4 ROBOTIC DOZERS
 
 ## 5.Mars Curiosity Robot
-The rover will analyse samples scooped from the soil and drilled from rocks. The record of the planet's climate and geology is essentially "written in the rocks and soil" -- in their formation, structure, and chemical composition. The rover's onboard laboratory will study rocks, soils, and the local geologic setting in order to detect chemical building blocks of life (e.g., forms of carbon) on Mars and will assess what the Martian environment was like in the past.
+The rover will analyse samples scooped from the soil and drilled from rocks. The record of the planet's climate and geology is essentially "written in the rocks and soil"  in their formation, structure, and chemical composition. The rover's onboard laboratory will study rocks, soils, and the local geologic setting in order to detect chemical building blocks of life on Mars and will assess what the Martian environment was like in the past.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
  > Fig 5 MARS CURIOSITY ROBOT
@@ -139,3 +139,9 @@ https://www.amazon.in/Best-Choice-Products-27MHz-Excavator/dp/B01MTRZQAU/ref=sr_
 3. This is a 360 degree full revolveable Remote Control Excavator with lights and sound.
 
 https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077TQTVWS/ref=sr_1_13?s=toys&ie=UTF8&qid=1549208304&sr=1-13&keywords=remote+control+bulldozer+truck
+ 
+4. 5 Channel Excavator Bucket RC Digger
+
+https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
+
+#  Reference

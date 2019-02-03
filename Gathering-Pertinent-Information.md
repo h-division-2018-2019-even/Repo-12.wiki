@@ -15,26 +15,26 @@ Automation of excavation process is essential in many fields.For example, in min
 
 ## 1.Self Driving Bulldozers
 Self driving bulldozers are built by a company called Built Robotics.
-Built Robotics is headquartered in Dogpatch in San Francisco where robotic construction material is refined and tested.  These self driving bulldozers offer a tailor made and highly efficient automation concept for excavation. Operators can program the size of hole needed for digging and then allow the vehicle do all the work.
+Built Robotics is headquartered in Dogpatch in San Francisco where robotic construction material is refined and tested.  These self driving bulldozers offer a tailor made and highly efficient automation concept for excavation. Operators can program the size of hole needed for digging and then allow the vehicle do all the work.[2]
 
-![](https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg)
+![](https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg)[3]
  >   Fig 1 SELF DRIVING BULLDOZER
 
 
 ## 2.Robotic Excavator
 Robotic Excavator manufactured by Autonomous Solutions is the foundation of nearly any mining operation and perform multiple heavy lifting tasks. Mechanical shovels equipped with vehicle automation technology can operate in unsafe areas.
-
+[4]
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg)
- >  Fig 2 ROBOTIC EXCAVATOR
+ >  Fig 2 ROBOTIC EXCAVATOR[5]
 
 ## 3.Articulated Dump Trucks(ADT)
-Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling components manufactured by Autonomous Solutions. With automation technology, ADT operators can experience dramatic improvements in mine safety and load haulage productivity.
+Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling components manufactured by Autonomous Solutions. With automation technology, ADT operators can experience dramatic improvements in mine safety and load haulage productivity.[6]
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg)
- >  Fig 3 ARTICULATED DUMP TRUCKS
+ >  Fig 3 ARTICULATED DUMP TRUCKS[7]
 
 ## 4. Robotic Dozers
-Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.
+Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.[8]
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg)
  >  Fig 4 ROBOTIC DOZERS
@@ -145,3 +145,11 @@ https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077
 https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 
 #  Reference
+[1]
+[2] https://www.theverge.com/2017/10/19/16502868/built-robotics-autonomous-bulldozer-excavation-google
+[3] 
+[4] https://www.asirobots.com/products/excavator/
+[5] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg
+[6] 
+[7] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg
+[8] https://www.asirobots.com/wp-content/uploads/pages/mining/MiningPage_02.jpg

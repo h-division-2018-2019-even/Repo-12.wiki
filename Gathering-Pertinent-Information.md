@@ -37,13 +37,13 @@ Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling componen
 Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.[8]
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg)
- >  Fig 4 ROBOTIC DOZERS
+ >  Fig 4 ROBOTIC DOZERS[9]
 
 ## 5.Mars Curiosity Robot
-The rover will analyse samples scooped from the soil and drilled from rocks. The record of the planet's climate and geology is essentially "written in the rocks and soil"  in their formation, structure, and chemical composition. The rover's onboard laboratory will study rocks, soils, and the local geologic setting in order to detect chemical building blocks of life on Mars and will assess what the Martian environment was like in the past.
+The rover will analyse samples scooped from the soil and drilled from rocks. The record of the planet's climate and geology is essentially "written in the rocks and soil"  in their formation, structure, and chemical composition. The rover's onboard laboratory will study rocks, soils, and the local geologic setting in order to detect chemical building blocks of life on Mars and will assess what the Martian environment was like in the past.[10]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
- > Fig 5 MARS CURIOSITY ROBOT
+ > Fig 5 MARS CURIOSITY ROBOT[11]
 
 ###  DIY PROJECTS
 1. Bot2karot: The Gardener Robot
@@ -150,6 +150,9 @@ https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 [3] 
 [4] https://www.asirobots.com/products/excavator/
 [5] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg
-[6] https://www.asirobots.com/products/dozer/
+[6] https://www.asirobots.com/products/adt/
 [7] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg
-[8] 
+[8] https://www.asirobots.com/products/dozer/
+[9] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg
+[10]
+[11] https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg

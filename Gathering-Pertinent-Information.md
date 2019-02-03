@@ -67,10 +67,17 @@ Excavators are heavy construction equipment consisting of boom, stick, bucket an
  
 
 https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
- 
+
+4. Bucket Chain Excavator
+
+This is a Remote Control Bucket Wheel Excavator made with help of a cardboard.
+
+https://www.youtube.com/watch?v=sX0TLCB8mkg
+
+5. Bucket Wheel Excavator
 
 
-
+https://www.youtube.com/watch?v=KG42OC2eXrE
 
  ###                                  Table 1 Information Collected by Various Resources
 
@@ -81,6 +88,7 @@ https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
 | 3      |  | Treads and Tracks | Helps in moving the collected soil| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 4      | Rechargeable Battery |  | Just as the name suggests it helps in recharging the battery| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 5      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
+| 6      |     | DC Gear Motor | 
  
 ## Remote Control Board
 ![](https://3.imimg.com/data3/VP/VK/MY-6366772/remote-control-for-home-appliances-500x500.jpg)
@@ -89,6 +97,7 @@ https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
 ## Gears 
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
 > Fig 10 GEARS
+
  ## Motor
 ![](https://media.rs-online.com/t_large/F5366046-01.jpg)
 > Fig 11 MOTOR 
@@ -99,9 +108,11 @@ https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
 ## Rechargeable Battery
 ![](https://media.rs-online.com/t_large/F6660370-01.jpg)
 > Fig 13 RECHARGEABLE BATTERY
+
 ## Connectors and Cables
 ![](https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg)
 > Fig 14 CONNECTORS AND CABLES
+
 
 
 

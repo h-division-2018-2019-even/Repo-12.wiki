@@ -10,44 +10,64 @@ Self driving bulldozers are built by a company called Built Robotics.
 Built Robotics is headquartered in Dogpatch in San Francisco where robotic construction material is refined and tested.  These self driving bulldozers offer a tailor made and highly efficient automation concept for excavation. Operators can program the size of hole needed for digging and then allow the vehicle do all the work.
 
 ![](https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg)
-   Fig 1 SELF DRIVING BULLDOZER
+ >   Fig 1 SELF DRIVING BULLDOZER
 
 
 ## 2.Robotic Excavator
 Robotic Excavator manufactured by Autonomous Solutions is the foundation of nearly any mining operation and perform multiple heavy lifting tasks. Mechanical shovels equipped with vehicle automation technology can operate in unsafe areas.
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg)
-  Fig 2 ROBOTIC EXCAVATOR
+ >  Fig 2 ROBOTIC EXCAVATOR
 
 ## 3.Articulated Dump Trucks(ADT)
 Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling components manufactured by Autonomous Solutions. With automation technology, ADT operators can experience dramatic improvements in mine safety and load haulage productivity.
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg)
-  Fig 3 ARTICULATED DUMP TRUCKS
+ >  Fig 3 ARTICULATED DUMP TRUCKS
 
 ## 4. Robotic Dozers
 Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg)
-  Fig 4 ROBOTIC DOZERS
+ >  Fig 4 ROBOTIC DOZERS
 
 ## 5.Mars Curiosity Robot
 The rover will analyse samples scooped from the soil and drilled from rocks. The record of the planet's climate and geology is essentially "written in the rocks and soil" -- in their formation, structure, and chemical composition. The rover's onboard laboratory will study rocks, soils, and the local geologic setting in order to detect chemical building blocks of life (e.g., forms of carbon) on Mars and will assess what the Martian environment was like in the past.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg)
- Fig 5 MARS CURIOSITY ROBOT
+ > Fig 5 MARS CURIOSITY ROBOT
 
  ###                                  Table 1 Information Collected by Various Resources
 
 | Sl.No. | Electronics | Mechanical | Mechanism or Working Principle Identified | Links |
 | ------ | ----------- | ---------- | ----------------------------------------- | ----- |    
 | 1      | Remote Control Board | Gears      | Controls the moving parts and allows smooth motion of the vehicle. |   https://www.youtube.com/watch?v=sX0TLCB8mkg |
-| 2      |  | Motors  | Drives the device and helps in rotation of wheels and digger and conveyor. belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
+| 2      |  | Motors  | Drives the device and helps in rotation of wheels and digger and conveyor belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 3      |  | Treads and Tracks | Helps in moving the collected soil| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 4      | Rechargeable Battery |  | Just as the name suggests it helps in recharging the battery| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 5      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
  
 ## Remote Control Board
- 
+![](https://3.imimg.com/data3/VP/VK/MY-6366772/remote-control-for-home-appliances-500x500.jpg)
+> Fig 6 REMOTE CONTROL BOARD
+
+## Gears 
+![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
+> Fig 7 GEARS
+ ## Motor
+![](https://media.rs-online.com/t_large/F5366046-01.jpg)
+> Fig 8 MOTOR 
+## Tracks and Treads
+![](http://www.robotcombat.com/images/store_tracks6_lg.jpg)
+> Fig 9 TRACKS AND TREADS
+
+## Rechargeable Battery
+![](https://media.rs-online.com/t_large/F6660370-01.jpg)
+> Fig 10 RECHARGEABLE BATTERY
+## Connectors and Cables
+![](https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg)
+> Fig 11 CONNECTORS AND CABLES
+
+
 
 

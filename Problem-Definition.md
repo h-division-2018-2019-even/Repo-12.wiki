@@ -5,12 +5,12 @@
 2)Who is going to use the bot?|Objective| Scientists
 3)Where will the bot be used?|Objective|On terrains and hills for collecting soil
 4)What materials will the machine collect?|Objective|Soil,mud,sand and gravel
-5)Should the bot display the collected data|Function|Yes
+5)Should the bot display the collected data?|Function|Yes
 6)Should the bot detect anything from the mud?|Function|No
-7)How will the machine be controlled|Function|Remote controlled
-8)How much should the machine cost|Constraint|Below 7000 Rupees
-9)How much should the bot weigh|Constraint|It should weigh less than 7 kg
-10)How deep should the bot be able to dig|Constraint|It should be able to dig around 3 to 4 centimeters
+7)How will the machine be controlled?|Function|Remote controlled
+8)How much should the machine cost?|Constraint|Below 7000 Rupees
+9)How much should the bot weigh?|Constraint|It should weigh less than 7 kg
+10)How deep should the bot be able to dig?|Constraint|It should be able to dig around 3 to 4 centimeters
 11)What amount of sample should the bot store?|Constraint|Around 1500 grams
 
 # Requirement Table from the survey

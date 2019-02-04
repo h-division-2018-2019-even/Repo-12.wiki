@@ -38,8 +38,8 @@ Path detection|Proximity sensors
 **Path Detection**|0|0|0|***|0
 
 # Ranking the objectives
-1. Storage
-2. Movement
+1. Movement
+2. Storage
 3. User Friendly
 4. Path Detection
 

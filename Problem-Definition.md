@@ -1,25 +1,23 @@
 # Problem Definition
 **Questions such as**|**Category**|**Answers given by the client**
 -|-|-
-What kind of interface should the bot have?|Objective|It should be interactive enough for scientists
-Who is going to use the bot?|Objective| Scientists
+What kind of interface should the bot have?|Objective|It should be interactive enough for the user
+Who is going to use the bot?|Objective| User
 Where will the bot be used?|Objective|On terrains and hills for collecting soil
 What materials will the machine collect?|Objective|Soil,mud,sand and gravel
-Should the bot display the collected data?|Function|Yes
-Should the bot detect anything from the mud?|Function|No
-How will the machine be controlled?|Function|Remote controlled
-How much should the machine cost?|Constraint|Below 7000 Rupees
-How much should the bot weigh?|Constraint|It should weigh less than 7 kg
+How will the machine be controlled?|Objective|Remote controlled
+How much should the machine cost?|Constraint|Below 4000 Rupees
+How much should the bot weigh?|Constraint|It should weigh less than 2 kg
 How deep should the bot be able to dig?|Constraint|It should be able to dig around 3 to 4 centimeters
-What amount of sample should the bot store?|Constraint|Around 1500 grams
+What amount of sample should the bot store?|Constraint|Around 100 grams
 
 # Requirement Table from the survey
 **Observation and from Lit.survey**|**Requirements**
 -|-
-Movement|Wheels and motors
-Detecting and climbing hills and rocks|IR Sensors
-Remote control|Mobiles
-Path detection|Proximity sensors
+Mobility | It should be able to move on irregular terrains  
+Detecting and climbing hills and rocks| It should detect obstacles from an optimal distance
+Remote control| Remote control should have a long range
+Path detection| 
 
 # Identifying client's objectives
 1. The bot should be able to move on hills and terrains

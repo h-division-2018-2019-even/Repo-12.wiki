@@ -93,7 +93,7 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 | ------ | ----------- | ---------- | ----------------------------------------- | ----- |    
 | 1      | Remote Control Board | Gears      | Remote Control Board Controls the moving parts and Gears allows smooth motion of the conveyer. |   https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 2      |  | Motors  | Drives the device and helps in rotation of wheels and digger and conveyor belt|https://www.youtube.com/watch?v=sX0TLCB8mkg |
-| 3      |  | Treads and Tracks | Helps in moving the collected soil| https://www.youtube.com/watch?v=sX0TLCB8mkg |
+| 3      |  | Treads and Tracks | Helps in moving the the bot| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 4      | Rechargeable Battery |  | Just as the name suggests it helps in recharging the battery| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 5      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
 | 6      |     | DC Gear Motor | It is used to reduce speed and increase torque | https://www.youtube.com/watch?v=KG42OC2eXrE https://electronics.stackexchange.com/questions/97477/difference-between-a-dc-motor-and-gear-motor |

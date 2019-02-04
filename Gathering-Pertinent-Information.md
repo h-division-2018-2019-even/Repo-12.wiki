@@ -106,10 +106,11 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 > Fig 9 REMOTE CONTROL BOARD[20]
 
 ## Gears 
+ 
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
 > Fig 10 GEARS[21]
 
- ## Motor
+ ## DC Motor
 ![](https://media.rs-online.com/t_large/F5366046-01.jpg)
 > Fig 11 MOTOR [22]
 
@@ -203,3 +204,4 @@ bot2karot-robot.jpg?itok=n6ku5Ifr
 [28] https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077TQTVWS/ref=sr_1_13?s=toys&ie=UTF8&qid=1549208304&sr=1-13&keywords=remote+control+bulldozer+truck
 
 [29] https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
+

@@ -5,7 +5,7 @@
 2)Who is going to use the bot?|Objective| Scientists
 3)Where will the bot be used?|Objective|On terrains and hills for collecting soil
 4)What materials will the machine collect?|Objective|Soil,mud,sand and gravel
-5)Should the bot display the collected data|Function|No
+5)Should the bot display the collected data|Function|Yes
 6)Should the bot detect anything from the mud?|Function|No
 7)How will the machine be controlled|Function|Remote controlled
 8)How much should the machine cost|Constraint|Below 7000 Rupees

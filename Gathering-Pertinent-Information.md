@@ -28,7 +28,7 @@ Robotic Excavator manufactured by Autonomous Solutions is the foundation of near
  >  Fig 2 ROBOTIC EXCAVATOR[5]
 
 ## 3. Bucket Chain Excavator
-Bucket chain excavators is heavy equipment used in surface mining.
+Bucket chain excavators is heavy equipment used in surface mining.The conventional programmed excavator control (BPS) is used to automate bucket-wheel and bucket-chain excavators.[37]
 
 ![](https://www07.abb.com/images/librariesprovider119/default-album/bucket-chain-excavator.jpg?sfvrsn=1)
 
@@ -201,8 +201,7 @@ https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 
 [12] https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
 
-[13] https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-
-bot2karot-robot.jpg?itok=n6ku5Ifr
+[13] https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
 
 [14] https://www.instructables.com/id/Remote-controlled-excavator/
 
@@ -249,3 +248,5 @@ bot2karot-robot.jpg?itok=n6ku5Ifr
 [35] https://new.abb.com/mining/open-pit-mining/bucket-chain-excavator
 
 [36] https://images-na.ssl-images-amazon.com/images/I/61K76waiVgL._SX425_.jpg
+
+[37] https://new.abb.com/mining/open-pit-mining/bucket-chain-excavator

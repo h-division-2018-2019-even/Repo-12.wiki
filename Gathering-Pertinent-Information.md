@@ -50,8 +50,8 @@ The rover will analyse samples scooped from the soil and drilled from rocks. The
 
  It is the first gardening robot.It is remotely controlled by smartphone to grow a vegetable garden.[12]
 
- ![](https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-bot2karot-robot.jpg?itok=n6ku5Ifr)[13]
-> Fig 6 BOT2KAROT 
+ ![](https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-bot2karot-robot.jpg?itok=n6ku5Ifr)
+> Fig 6 BOT2KAROT [13]
 
 https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
 
@@ -106,8 +106,7 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 > Fig 9 REMOTE CONTROL BOARD[20]
 
 ## Gears 
-  Working : Gears transmit power from one part of the machine to another [30]
-  Principle : Gears produce a change in torque which creates mechanical advantage through their gear ratio[31]
+  Working Principle: Gears transmit power from one part of the machine to another[30]. Gears produce a change in torque which creates mechanical advantage through their gear ratio[31]
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
 > Fig 10 GEARS[21]
 
@@ -157,6 +156,7 @@ https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077
 4. 5 Channel Excavator Bucket RC Digger [29]
 
 https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
+
 
 #  Reference
 [1] https://www.researchgate.net/publication/221786415_Robotic_Excavation

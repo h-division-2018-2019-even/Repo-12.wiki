@@ -9,7 +9,7 @@ How will the machine be controlled?|Objective|Wireless controller which has a lo
 How much should the machine cost?|Constraint|Below 4000 Rupees
 How much should the bot weigh?|Constraint|It should weigh less than 2 kg
 How deep should the bot be able to dig?|Constraint|It should be able to dig around 3 to 4 centimeters
-What amount of sample should the bot store?|Constraint|Around 100 grams
+What amount of sample should the bot store?|Function|Around 100 grams
 
 # Requirement Table from the survey
 **Observation and from Lit.survey**|**Requirements**

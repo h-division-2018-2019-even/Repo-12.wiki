@@ -97,7 +97,7 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 | 4      | Rechargeable Battery |  | Just as the name suggests it helps in recharging the battery| https://www.youtube.com/watch?v=sX0TLCB8mkg |
 | 5      | Connectors and cables | | Connect DC Motor to Remote Control Board and charger to other power systems| https://www.youtube.com/watch?v=sX0TLCB8mkg | 
 | 6      |     | DC Gear Motor | It is used to reduce speed and increase torque | https://www.youtube.com/watch?v=KG42OC2eXrE https://electronics.stackexchange.com/questions/97477/difference-between-a-dc-motor-and-gear-motor |
-| 7      |     | DC Dual Shaft Gear Motor | |  https://www.youtube.com/watch?v=sX0TLCB8mkg https://veerobot.com/store/ROB-MAA-GRMT-1002 |
+| 7      |     | DC Dual Shaft Gear Motor | It gives good torque and rpm at low voltages |  https://www.youtube.com/watch?v=sX0TLCB8mkg https://veerobot.com/store/ROB-MAA-GRMT-1002 |
  
 ## Remote Control Board
 

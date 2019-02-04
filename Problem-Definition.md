@@ -46,8 +46,10 @@ Path detection| The bot should be able to switch on headlights as soon as the br
 ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 4000 rupees.
 
 # Identifying Functions
-1. Displaying the collected data
-2. Remote controlled bot
+1. Smooth motion
+2. Automatic Lights
+3. Optimal Storage Capacity
+4. Easily portable bot
 
 # Problem definition version 1.2
 ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels) and storing it inside it. It should be able to move on irregular terrains. It should cost less than 4000 rupees.The bot should be able to display the collected data. The bot should have an effective remote control system.

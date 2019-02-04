@@ -17,8 +17,8 @@ Automation of excavation process is essential in many fields.For example, in min
 Self driving bulldozers are built by a company called Built Robotics.
 Built Robotics is headquartered in Dogpatch in San Francisco where robotic construction material is refined and tested.  These self driving bulldozers offer a tailor made and highly efficient automation concept for excavation. Operators can program the size of hole needed for digging and then allow the vehicle do all the work.[2]
 
-![](https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg)[3]
- >   Fig 1 SELF DRIVING BULLDOZER
+![](https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg)
+ >   Fig 1 SELF DRIVING BULLDOZER[3]
 
 
 ## 2.Robotic Excavator
@@ -107,10 +107,14 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 
 ## Gears 
   Working Principle: Gears transmit power from one part of the machine to another[30]. Gears produce a change in torque which creates mechanical advantage through their gear ratio[31]
+
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
 > Fig 10 GEARS[21]
 
  ## DC Motor
+ Working Principle: A motor is an elecrical device which converts electrical energy to mechanical energy.
+ Construction : A stator is the static part of the DC machine that houses the field windings and receives the supply. A rotor is the rotating part of the DC machine that brings about the mechanical rotations. All these parts put together make up the total construction of a DC motor.[32]
+
 ![](https://media.rs-online.com/t_large/F5366046-01.jpg)
 > Fig 11 MOTOR [22]
 
@@ -119,6 +123,9 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 > Fig 12 TRACKS AND TREADS [23]
 
 ## Rechargeable Battery
+
+Working Principle : In a rechargeable battery, the reaction is reversible. When electrical energy from an outside source is applied to a secondary cell, the negative-to-positive electron flow that occurs during discharge is reversed, and the cell's charge is restored.[33]
+
 ![](https://media.rs-online.com/t_large/F6660370-01.jpg)
 > Fig 13 RECHARGEABLE BATTERY [24]
 
@@ -221,3 +228,7 @@ bot2karot-robot.jpg?itok=n6ku5Ifr
 [30] https://www.explainthatstuff.com/gears.html
 
 [31] https://en.wikipedia.org/wiki/Gear
+
+[32] https://www.electrical4u.com/construction-of-dc-motor-yoke-poles-armature-field-winding-commutator-brushes-of-dc-motor/
+
+[33] https://electronics.howstuffworks.com/everyday-tech/battery5.htm

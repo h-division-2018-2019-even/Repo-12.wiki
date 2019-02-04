@@ -34,14 +34,14 @@ Path detection|Proximity sensors
 -|-|-|-|-|-
 **Movement**|***|1|1|1|3
 **Storage**|0|***|1|1|2
-**User friendly**|0|0|***|0|0
-**Path Detection**|0|0|1|***|1
+**User friendly**|0|0|***|1|1
+**Path Detection**|0|0|0|***|0
 
 # Ranking the objectives
 1. Storage
 2. Movement
-3. Path Detection
-4. User friendly
+3. User Friendly
+4. Path Detection
 
 # Problem definition version 1.1
 ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 7000 rupees.

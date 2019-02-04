@@ -9,7 +9,7 @@
 # INTRODUCTION
 Excavation in general term is the process of removing soil, ore or any bulk material from its original place, by digging, cutting and scooping or a combination of them and loading it. 
 The term Excavation Bot implies the application of state of the art in robot motion control for automating excavating machinery, so that such a machine can accomplish excavation tasks by itself and without the continuous supervision and intervention of an operator.
-Automation of excavation process is essential in many fields.For example, in mining for more productivity,safety of workers and more efficiency an automated system is desirable,in remote places like moon an automated excavating device is required to collect the samples.
+Automation of excavation process is essential in many fields.For example, in mining for more productivity,safety of workers and more efficiency an automated system is desirable,in remote places like moon an automated excavating device is required to collect the samples.[1]
 
 #  EXISTING SOLUTIONS
 
@@ -82,7 +82,7 @@ This is a Remote Control Bucket Wheel Excavator made with help of a cardboard.[1
 
 https://www.youtube.com/watch?v=sX0TLCB8mkg
 
-5. Bucket Wheel Excavator
+5. Bucket Wheel Excavator [19]
 
 
 https://www.youtube.com/watch?v=gpEjF8zvCXg
@@ -103,63 +103,103 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 
 
 ![](https://3.imimg.com/data3/VP/VK/MY-6366772/remote-control-for-home-appliances-500x500.jpg)
-> Fig 9 REMOTE CONTROL BOARD
+> Fig 9 REMOTE CONTROL BOARD[20]
 
 ## Gears 
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
-> Fig 10 GEARS
+> Fig 10 GEARS[21]
 
  ## Motor
 ![](https://media.rs-online.com/t_large/F5366046-01.jpg)
-> Fig 11 MOTOR 
+> Fig 11 MOTOR [22]
+
 ## Tracks and Treads
 ![](http://www.robotcombat.com/images/store_tracks6_lg.jpg)
-> Fig 12 TRACKS AND TREADS
+> Fig 12 TRACKS AND TREADS [23]
 
 ## Rechargeable Battery
 ![](https://media.rs-online.com/t_large/F6660370-01.jpg)
-> Fig 13 RECHARGEABLE BATTERY
+> Fig 13 RECHARGEABLE BATTERY [24]
 
 ## Connectors and Cables
 ![](https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg)
-> Fig 14 CONNECTORS AND CABLES
+> Fig 14 CONNECTORS AND CABLES [25]
 
 # Existing Market Solutions
 
-1. This is a Remote Control Bulldozer Crane. 
+1. This is a Remote Control Bulldozer Crane.[26] 
 
 https://www.amazon.in/TEENA-EXPORTS-IMPORTS-Bulldozer-Multicolour/dp/B0759RT8PD/ref=sr_1_2?s=toys&ie=UTF8&qid=1549208304&sr=1-2&keywords=remote+control+bulldozer+truck
 
-2. Excavator Bulldozer with Remote Conrol
+2. Excavator Bulldozer with Remote Control [27]
 
   
 https://www.amazon.in/Best-Choice-Products-27MHz-Excavator/dp/B01MTRZQAU/ref=sr_1_6?s=toys&ie=UTF8&qid=1549208304&sr=1-6&keywords=remote+control+bulldozer+truck
 
-3. This is a 360 degree full revolveable Remote Control Excavator with lights and sound.
+3. This is a 360 degree full revolveable Remote Control Excavator with lights and sound.[28]
 
 https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077TQTVWS/ref=sr_1_13?s=toys&ie=UTF8&qid=1549208304&sr=1-13&keywords=remote+control+bulldozer+truck
  
-4. 5 Channel Excavator Bucket RC Digger
+4. 5 Channel Excavator Bucket RC Digger [29]
 
 https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 
 #  Reference
 [1]
+
 [2] https://www.theverge.com/2017/10/19/16502868/built-robotics-autonomous-bulldozer-excavation-google
+
 [3] 
+
 [4] https://www.asirobots.com/products/excavator/
+
 [5] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg
+
 [6] https://www.asirobots.com/products/adt/
+
 [7] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg
+
 [8] https://www.asirobots.com/products/dozer/
+
 [9] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg
+
 [10]
+
 [11] https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg
+
 [12] https://www.instructables.com/contest/designforrobotics2017/design/Bot2Karot/
-[13] https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-bot2karot-robot.jpg?itok=n6ku5Ifr
+
+[13] https://www.gouvernement.fr/sites/default/files/styles/illustration-gauche/public/locale/illustration/2015/11/sarrey-
+bot2karot-robot.jpg?itok=n6ku5Ifr
+
 [14] https://www.instructables.com/id/Remote-controlled-excavator/
+
 [15] https://cdn.instructables.com/F3L/7CF2/HKBFBHNG/F3L7CF2HKBFBHNG.LARGE.jpg?auto=webp&width=933
+
 [16] https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
+
 [17] https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg
+
 [18] https://www.youtube.com/watch?v=sX0TLCB8mkg
-[19] 
+
+[19] https://www.youtube.com/watch?v=gpEjF8zvCXg
+
+[20] https://3.imimg.com/data3/VP/VK/MY-6366772/remote-control-for-home-appliances-500x500.jpg
+
+[21] https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg
+
+[22] https://media.rs-online.com/t_large/F5366046-01.jpg
+
+[23] http://www.robotcombat.com/images/store_tracks6_lg.jpg
+
+[24] https://media.rs-online.com/t_large/F6660370-01.jpg
+
+[25] https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg
+
+[26] https://www.amazon.in/TEENA-EXPORTS-IMPORTS-Bulldozer-Multicolour/dp/B0759RT8PD/ref=sr_1_2?s=toys&ie=UTF8&qid=1549208304&sr=1-2&keywords=remote+control+bulldozer+truck
+
+[27] https://www.amazon.in/Best-Choice-Products-27MHz-Excavator/dp/B01MTRZQAU/ref=sr_1_6?s=toys&ie=UTF8&qid=1549208304&sr=1-6&keywords=remote+control+bulldozer+truck
+
+[28] https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077TQTVWS/ref=sr_1_13?s=toys&ie=UTF8&qid=1549208304&sr=1-13&keywords=remote+control+bulldozer+truck
+
+[29] https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT

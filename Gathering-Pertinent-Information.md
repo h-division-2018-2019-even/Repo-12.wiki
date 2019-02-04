@@ -127,6 +127,18 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 ![](https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg)
 > Fig 14 CONNECTORS AND CABLES [25]
 
+## DC gear motor
+
+![](https://i.ebayimg.com/images/g/2m8AAOSw1CBZ4Hqj/s-l640.jpg)
+
+> Fig 15 DC GEAR MOTOR
+
+DC dual shaft gear motor
+
+![](https://p.globalsources.com/IMAGES/PDT/BIG/488/B1146948488.jpg)
+
+> Fig 16 DC DUAL SHAFT GEAR MOTOR
+
 # Existing Market Solutions
 
 1. This is a Remote Control Bulldozer Crane.[26] 
@@ -147,11 +159,11 @@ https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077
 https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 
 #  Reference
-[1]
+[1] https://www.researchgate.net/publication/221786415_Robotic_Excavation
 
 [2] https://www.theverge.com/2017/10/19/16502868/built-robotics-autonomous-bulldozer-excavation-google
 
-[3] 
+[3] https://media.wired.com/photos/59e7c354ff06b42f24b608c3/master/pass/selfdrivingtractor-FA.jpg
 
 [4] https://www.asirobots.com/products/excavator/
 
@@ -165,7 +177,7 @@ https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 
 [9] https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_Dozer_01_thumb.jpg
 
-[10]
+[10] https://www.nasa.gov/mission_pages/msl/index.html
 
 [11] https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg
 
@@ -209,5 +221,3 @@ bot2karot-robot.jpg?itok=n6ku5Ifr
 [30] https://www.explainthatstuff.com/gears.html
 
 [31] https://en.wikipedia.org/wiki/Gear
-
-[32] 

@@ -27,11 +27,12 @@ Robotic Excavator manufactured by Autonomous Solutions is the foundation of near
 ![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Excavator_00_thumb.jpg)
  >  Fig 2 ROBOTIC EXCAVATOR[5]
 
-## 3.Articulated Dump Trucks(ADT)
-Articulated Dump Trucks (ADT’s) are one of the most versatile Hauling components manufactured by Autonomous Solutions. With automation technology, ADT operators can experience dramatic improvements in mine safety and load haulage productivity.[6]
+## 3. Bucket Chain Excavator
+Bucket chain excavators is heavy equipment used in surface mining.
 
-![](https://www.asirobots.com/wp-content/uploads/pages/products/gallery/Mining_ADT_00_thumb.jpg)
- >  Fig 3 ARTICULATED DUMP TRUCKS[7]
+![](https://www07.abb.com/images/librariesprovider119/default-album/bucket-chain-excavator.jpg?sfvrsn=1)
+
+> Fig 3 BUCKET CHAIN EXCAVATOR [35]
 
 ## 4. Robotic Dozers
 Bulldozers perform some of the most gruelling earth moving tasks. Equipped with remote control tele-operated or fully automated dozers, operators can now safely and efficiently perform tedious and sometimes dangerous tasks. These are also manufactured by Autonomous Solutions.[8]
@@ -133,17 +134,13 @@ Working Principle : In a rechargeable battery, the reaction is reversible. When 
 ![](https://image.dhgate.com/0x0/f2/albu/g5/M01/71/10/rBVaI1lDa-yAfF1ZAADQsJtWaqY252.jpg)
 > Fig 14 CONNECTORS AND CABLES [25]
 
-## DC gear motor
+## DC dual shaft gear motor
 
-![](https://i.ebayimg.com/images/g/2m8AAOSw1CBZ4Hqj/s-l640.jpg)
-
-> Fig 15 DC GEAR MOTOR
-
-DC dual shaft gear motor
+Working Principle : Gear motors are primarily used to reduce speed in a series of gears, which in turn creates more torque.[34]
 
 ![](https://p.globalsources.com/IMAGES/PDT/BIG/488/B1146948488.jpg)
 
-> Fig 16 DC DUAL SHAFT GEAR MOTOR
+> Fig 15 DC DUAL SHAFT GEAR MOTOR
 
 # Existing Market Solutions
 
@@ -232,3 +229,7 @@ bot2karot-robot.jpg?itok=n6ku5Ifr
 [32] https://www.electrical4u.com/construction-of-dc-motor-yoke-poles-armature-field-winding-commutator-brushes-of-dc-motor/
 
 [33] https://electronics.howstuffworks.com/everyday-tech/battery5.htm
+
+[34] https://www.doityourself.com/stry/how-a-gear-motor-works
+
+[35] https://new.abb.com/mining/open-pit-mining/bucket-chain-excavator

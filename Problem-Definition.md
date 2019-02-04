@@ -19,6 +19,7 @@ Detecting and climbing hills and rocks| It should detect obstacles from an optim
 Remote control| Remote control should have a long range
 Path detection| The bot should be able to switch on headlights as soon as the brightness decreases beyond a certain level
 
+
 # Identifying client's objectives
 1. The bot should be able to move on irregular terrains.
 2. It should have a storage capacity which is able to store at least 100 gram of soil.
@@ -42,24 +43,24 @@ Path detection| The bot should be able to switch on headlights as soon as the br
 4. Path Detection
 
 # Problem definition version 1.1
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 4000 rupees.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 4000 rupees.
 
 # Identifying Functions
 1. Displaying the collected data
 2. Remote controlled bot
 
 # Problem definition version 1.2
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it. It should be able to move on irregular terrains. It should cost less than 4000 rupees.The bot should be able to display the collected data. The bot should have an effective remote control system.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels) and storing it inside it. It should be able to move on irregular terrains. It should cost less than 4000 rupees.The bot should be able to display the collected data. The bot should have an effective remote control system.
 
 
 # Identifying constraints
 1. Cost
 2. Weight
-3. Digging depth
+3. Digging depth.
 4. Weight of materials that can be collected
 
 # Problem definition version 1.3
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it. It should be able to move on hills and terrains .The bot should be able to display the collected data. The bot should have an effective remote control system.The bot should cost less than 4000 rupees and weigh less than 2 Kgs. The bot should be able to dig to a depth about 3 to 4 centimeters and collect at least 100 grams of mud or sand.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels) and storing it inside it. It should be able to move on irregular terrains .The bot should be able to display the collected data. The bot should have an effective remote control system.The bot should cost less than 4000 rupees and weigh less than 2 Kgs. The bot should be able to dig to a depth about 3 to 4 centimeters and collect at least 100 grams of mud or sand.
 
 
 

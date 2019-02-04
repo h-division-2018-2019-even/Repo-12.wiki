@@ -49,10 +49,9 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 # Identifying Functions
 1. Displaying the collected data
 2. Remote controlled bot
-3. Detecting elements from the mud
 
 # Problem definition version 1.2
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 7000 rupees.The bot should be able to detect different types of elements present in the collected sand and display the collected data. The bot should have an effective remote control system.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 7000 rupees.The bot should be able to display the collected data. The bot should have an effective remote control system.
 
 
 # Identifying constraints
@@ -62,7 +61,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 4. Weight of materials that can be collected
 
 # Problem definition version 1.3
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 7000 rupees.The bot should be able to detect different types of elements present in the collected sand and display the collected data. The bot should have an effective remote control system.The bot should cost less than 7000 rupees and weigh less than 7 Kgs. The bot should be able to dig to a depth about 3 to 4 centimeters and collect at least 1500 grams of mud or sand.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(mud,sand or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 7000 rupees.The bot should be able to display the collected data. The bot should have an effective remote control system.The bot should cost less than 7000 rupees and weigh less than 7 Kgs. The bot should be able to dig to a depth about 3 to 4 centimeters and collect at least 1500 grams of mud or sand.
 
 
 

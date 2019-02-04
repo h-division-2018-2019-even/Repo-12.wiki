@@ -106,7 +106,8 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 > Fig 9 REMOTE CONTROL BOARD[20]
 
 ## Gears 
- 
+  Working : Gears transmit power from one part of the machine to another [30]
+  Principle : Gears produce a change in torque which creates mechanical advantage through their gear ratio[31]
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2017/11/Spur-Gears.jpg)
 > Fig 10 GEARS[21]
 
@@ -205,3 +206,8 @@ bot2karot-robot.jpg?itok=n6ku5Ifr
 
 [29] https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 
+[30] https://www.explainthatstuff.com/gears.html
+
+[31] https://en.wikipedia.org/wiki/Gear
+
+[32] 

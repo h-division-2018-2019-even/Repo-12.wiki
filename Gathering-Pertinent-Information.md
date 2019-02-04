@@ -139,9 +139,10 @@ Working Principle : In a rechargeable battery, the reaction is reversible. When 
 
 Working Principle : Gear motors are primarily used to reduce speed in a series of gears, which in turn creates more torque.[34]
 
-![](https://p.globalsources.com/IMAGES/PDT/BIG/488/B1146948488.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/61K76waiVgL._SX425_.jpg)
 
-> Fig 15 DC DUAL SHAFT GEAR MOTOR
+> Fig 15 DC DUAL SHAFT GEAR MOTOR[36]
+
 
 # Existing Market Solutions
 
@@ -162,7 +163,7 @@ https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077
 
 https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 
-# ## Cost Estimation
+ ## Cost Estimation
 
 | Product | Cost(in Rupees) |
 |---------|-----------------|
@@ -246,3 +247,5 @@ bot2karot-robot.jpg?itok=n6ku5Ifr
 [34] https://www.doityourself.com/stry/how-a-gear-motor-works
 
 [35] https://new.abb.com/mining/open-pit-mining/bucket-chain-excavator
+
+[36] https://images-na.ssl-images-amazon.com/images/I/61K76waiVgL._SX425_.jpg

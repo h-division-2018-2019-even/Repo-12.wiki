@@ -172,7 +172,7 @@ https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
 | Treads and Tracks| 140|
 | Rechargeable battery| 245|
 | Gears | 80 |
-  
+| Total Cost| 2908 |
 
 
 

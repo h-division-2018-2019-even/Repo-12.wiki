@@ -113,7 +113,8 @@ https://www.youtube.com/watch?v=gpEjF8zvCXg
 > Fig 10 GEARS[21]
 
  ## DC Motor
- Working Principle: A motor is an elecrical device which converts electrical energy to mechanical energy.
+ Working Principle : A motor is an elecrical device which converts electrical energy to mechanical energy.
+
  Construction : A stator is the static part of the DC machine that houses the field windings and receives the supply. A rotor is the rotating part of the DC machine that brings about the mechanical rotations. All these parts put together make up the total construction of a DC motor.[32]
 
 ![](https://media.rs-online.com/t_large/F5366046-01.jpg)
@@ -160,6 +161,18 @@ https://www.amazon.in/ORGINAL-Functional-Excavator-Electric-Construction/dp/B077
 4. 5 Channel Excavator Bucket RC Digger [29]
 
 https://www.amazon.in/Channel-Excavator-Bucket-Control-Vehicle/dp/B07BM8TXGT
+
+# ## Cost Estimation
+
+| Product | Cost(in Rupees) |
+|---------|-----------------|
+| Arduino Kit | 2223|
+| DC gear motor| 220|
+| Treads and Tracks| 140|
+| Rechargeable battery| 245|
+| Gears | 80 |
+  
+
 
 
 #  Reference

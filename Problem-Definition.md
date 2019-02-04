@@ -5,7 +5,7 @@ What kind of interface should the bot have?|Objective|It should be interactive e
 Who is going to use the bot?|Objective| User
 Where will the bot be used?|Objective| On irregular terrains for collecting regolith.
 What materials will the machine collect?|Objective|Soil,mud,sand and gravel.
-How will the machine be controlled?|Objective|Remote controlled which has a long range.
+How will the machine be controlled?|Objective|Wireless controller which has a long range.
 How much should the machine cost?|Constraint|Below 4000 Rupees
 How much should the bot weigh?|Constraint|It should weigh less than 2 kg
 How deep should the bot be able to dig?|Constraint|It should be able to dig around 3 to 4 centimeters
@@ -16,8 +16,8 @@ What amount of sample should the bot store?|Constraint|Around 100 grams
 -|-
 Mobility | It should be able to move on irregular terrains  
 Detecting and climbing hills and rocks| It should detect obstacles from an optimal distance
-Remote control| Remote control should have a long range
-Path detection| The bot should be able to switch on headlights as soon as the brightness decreases beyond a certain level
+Wireless control| Wireless control should have a long range
+Night Mode| The bot should be able to switch on headlights as soon as the brightness decreases beyond a certain level
 
 
 # Identifying client's objectives

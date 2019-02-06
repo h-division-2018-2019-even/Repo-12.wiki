@@ -5,11 +5,12 @@ What kind of interface should the bot have?|Objective|It should be interactive e
 Who is going to use the bot?|Objective| User
 Where will the bot be used?|Objective| On irregular terrains for collecting regolith.
 What materials will the machine collect?|Objective|Soil,mud,sand and gravel.
-How will the machine be controlled?|Objective| By a wireless controller which has a long range.
+How will the machine be controlled?|Objective| By a wireless controller.
 How much should the machine cost?|Constraint|Below 4000 Rupees
 How much should the bot weigh?|Constraint|It should weigh less than 2 kg
 How deep should the bot be able to dig?|Constraint|It should be able to dig around 3 to 4 centimeters
 What amount of sample should the bot store?|Function|Around 100 grams
+Do you want the bot to detect obstacles|Function|Yes
 
 # Requirement Table from the survey
 **Observation and from Lit.survey**|**Requirements**
@@ -49,9 +50,10 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 1. Smooth motion
 2. Automatic Lights
 3. Storage
+4. Path Detection
 
 # Problem definition version 1.2
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should also have a night mode in which it can automatically switch on lights as soon as the brightness reduces beyond a certain level.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should also have a night mode in which it can automatically switch on lights as soon as the brightness reduces beyond a certain level. The bot should be able to detect obstacles.
 
 # Identifying constraints
 1. Cost
@@ -60,7 +62,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 4. Storage Capacity
 
 # Problem definition version 1.3
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains .The bot should be able to display the collected data. The bot should have an effective wireless control system.The bot should cost less than 4000 rupees and weigh less than 2 Kgs. The bot should be able to dig to a depth about 3 to 4 centimeters and collect 50 to 100 grams of mud or sand.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should be able to detect obstacles. The bot should cost less than 4000 rupees and weigh less than 2 kg. The bot should be able to dig to a depth about 3 to 4 centimeters and collect 50 to 100 grams of mud or sand.
 
 
 

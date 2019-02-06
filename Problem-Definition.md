@@ -1,11 +1,11 @@
 # Problem Definition
-**Questions such as**|**Category**|**Answers given by the client**
+**Questions**|**Category**|**Answers given by the client**
 -|-|-
 What kind of interface should the bot have?|Objective|It should be interactive enough for the user
 Who is going to use the bot?|Objective| User
 Where will the bot be used?|Objective| On irregular terrains for collecting regolith.
 What materials will the machine collect?|Objective|Soil,mud,sand and gravel.
-How will the machine be controlled?|Objective|Wireless controller which has a long range.
+How will the machine be controlled?|Objective| By a wireless controller which has a long range.
 How much should the machine cost?|Constraint|Below 4000 Rupees
 How much should the bot weigh?|Constraint|It should weigh less than 2 kg
 How deep should the bot be able to dig?|Constraint|It should be able to dig around 3 to 4 centimeters
@@ -29,40 +29,38 @@ Night Mode| The bot should be able to switch on headlights as soon as the bright
 # Prioritize the identified design objectives
 ## Pairwise comparison chart
 
-**Objectives**|**Mobility**|**Storage**|**User friendly**|**Path Detection**|Total
+**Objectives**|**Mobility**|**Collecting Soil**|**User friendly**|**Portability**|Total
 -|-|-|-|-|-
 **Mobility**|***|1|1|1|3
-**Storage**|0|***|1|1|2
+**Collecting Soil**|0|***|1|1|2
 **User friendly**|0|0|***|1|1
-**Path Detection**|0|0|0|***|0
+**Portability**|0|0|0|***|0
 
 # Ranking the objectives
 1. Mobility
-2. Storage
+2. Collecting Soil
 3. User Friendly
-4. Path Detection
+4. Portability
 
 # Problem definition version 1.1
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith or gravels) and storing it inside it and it should be able to move on hills and terrains and the bot should cost less than 4000 rupees.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith or gravels).The bot should necessarily be portable.
 
 # Identifying Functions
 1. Smooth motion
 2. Automatic Lights
-3. Optimal Storage Capacity
-4. Easily portable bot
+3. Storage
 
 # Problem definition version 1.2
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels) and storing it inside it. It should be able to move on irregular terrains. It should cost less than 4000 rupees.The bot should be able to display the collected data. The bot should have an effective remote control system.
-
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should also have a night mode in which it can automatically switch on lights as soon as the brightness reduces beyond a certain level.
 
 # Identifying constraints
 1. Cost
-2. Weight
+2. Weight of bot
 3. Digging depth.
-4. Weight of materials that can be collected
+4. Storage Capacity
 
 # Problem definition version 1.3
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels) and storing it inside it. It should be able to move on irregular terrains .The bot should be able to display the collected data. The bot should have an effective remote control system.The bot should cost less than 4000 rupees and weigh less than 2 Kgs. The bot should be able to dig to a depth about 3 to 4 centimeters and collect at least 100 grams of mud or sand.
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains .The bot should be able to display the collected data. The bot should have an effective wireless control system.The bot should cost less than 4000 rupees and weigh less than 2 Kgs. The bot should be able to dig to a depth about 3 to 4 centimeters and collect 50 to 100 grams of mud or sand.
 
 
 

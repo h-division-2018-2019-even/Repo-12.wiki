@@ -44,7 +44,7 @@ Night Mode| The bot should be able to switch on headlights as soon as the bright
 4. Portability
 
 # Problem definition version 1.1
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith or gravels).The bot should necessarily be portable.
+Design a bot which is user friendly and which can be helpful for collecting sample(regolith or gravels).The bot should necessarily be portable.
 
 # Identifying Functions
 1. Smooth motion
@@ -53,7 +53,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 4. Path Detection
 
 # Problem definition version 1.2
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should also have a night mode in which it can automatically switch on lights as soon as the brightness reduces beyond a certain level. The bot should be able to detect obstacles.
+Design a bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should also have a night mode in which it can automatically switch on lights as soon as the brightness reduces beyond a certain level. The bot should be able to detect obstacles.
 
 # Identifying constraints
 1. Cost
@@ -62,7 +62,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 4. Storage Capacity
 
 # Problem definition version 1.3
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should be able to detect obstacles. The bot should cost less than 4000 rupees and weigh less than 2 kg. The bot should be able to dig to a depth about 3 to 4 centimeters and collect 50 to 100 grams of mud or sand.
+Design a bot which is user friendly and which can be helpful for collecting sample(regolith and gravels).It should be able to store the collected sample. The bot should necessarily be portable. It should be able to move on irregular terrains. The bot should have an effective wireless control system.The bot should be able to detect obstacles. The bot should cost less than 4000 rupees and weigh less than 2 kg. The bot should be able to dig to a depth about 3 to 4 centimeters and collect 50 to 100 grams of mud or sand.
 
 
 

@@ -2,7 +2,7 @@
 
 
 # Main Functions
-1. Rechargeable
+1. Rechargeableity
 2. All terrain movable
 3. Collection
 4. Storage

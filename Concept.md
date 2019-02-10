@@ -10,4 +10,9 @@
 6. Automatic Lights
 
 # User Interaction - System Behavior Table
-|User Interaction|System Behavior|  
+| User Interaction | System Behavior |  
+-|-
+|Charging| |
+| Connect the charging plug of device to socket and switch on | The battery of the device starts charging |
+Starting the Device |  |
+| Switch on the power button in wireless controller | It actuates electricity and starts all the subsystems |  

@@ -2,7 +2,7 @@
 
 ![unnamed](https://user-images.githubusercontent.com/46991601/52534339-738c4f00-2d66-11e9-828b-7d7a14f86fcf.png)
 # Main Functions
-1. Recharge ability
+1. Rechargability
 2. Obstacle Detection
 3. Brightness Detection
 4. All terrain movable

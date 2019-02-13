@@ -36,7 +36,4 @@
 Parts | Type 1 | Type 2 | Type 3 | Type 4 
 -|-|-|-|-
 Obstacle Detection | | | |
-Brightness Detection | ![](https://en.wikipedia.org/wiki/File:Phototubes.jpg) | | | 
-
-
-
+Brightness Detection |  | | | 

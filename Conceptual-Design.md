@@ -8,6 +8,10 @@
 3. Movement
 4. Collection and Storage 
 
+# FUNCTION TREE
+![screenshot 14 _li](https://user-images.githubusercontent.com/46924054/52721644-1f84a300-2fd0-11e9-840a-28ec88097ebc.jpg)
+
+
 # User Interaction - System Behavior Table
 ### 1. Detecting obstacles
 |SR no.| User Interaction | System Behavior |  

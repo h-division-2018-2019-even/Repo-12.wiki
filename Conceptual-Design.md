@@ -25,7 +25,7 @@
 |1. | Control the direction of the device using wireless controller | The device receives signal from the user | 
 -|-|Executes the movement and moves in the direction given by the user |
 
-### 6. Collection and Storage
+### 4. Collection and Storage
 |SR no.| User Interaction | System Behavior |  
 -|-|-
 |1. | Instruct the bot to collect the sample | The device receives the instructions 

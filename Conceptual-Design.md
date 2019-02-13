@@ -32,3 +32,11 @@
 -|-| Starts collecting the sample |
 |2. | Instruct the bot to store the collected samples | The device receives the instructions and stores the collected samples
 
+# Morphological Chart
+Parts | Type 1 | Type 2 | Type 3 | Type 4 
+-|-|-|-|-
+Obstacle Detection | | | |
+Brightness Detection | ![](https://en.wikipedia.org/wiki/File:Phototubes.jpg) | | | 
+
+
+

@@ -1,6 +1,7 @@
 # Black Box
 
-![unnamed](https://user-images.githubusercontent.com/46991601/52534339-738c4f00-2d66-11e9-828b-7d7a14f86fcf.png)
+![screenshot 13](https://user-images.githubusercontent.com/46924054/52715065-8058af00-2fc1-11e9-9bcb-aafa3a82efae.png)
+
 # Main Functions
 1. Obstacle Detection
 2. Brightness Detection
@@ -35,7 +36,7 @@
 # Morphological Chart
 Parts | Type 1 | Type 2 | Type 3 | Type 4 |
 -|-|-|-|-|
-Obstacle Detection | ![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg) | ![](https://5.imimg.com/data5/AN/CW/MY-22955615/ultrasonic-sensor-module-hc-sr04-500x500.jpg) | ![](https://3.imimg.com/data3/QT/IU/MY-13292813/pir-sensor-500x500-500x500.jpg) |
-Brightness Detection | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdLj623odFeTnIw9Syf4QE5X1Ebkz-6FkppyZ6cRA720v_ZsRM) | ![](http://www.uchidg.com/photo/pt2077592-coated_12mm_10m_ohm_cds_photoconductive_cell_metal_for_electric_circuit.jpg) | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfQraVrXWjJ9S1Q_2YuozK0wZdooBkex5-aXp6J2Z3GaZ7NqT4) | |
+Obstacle Detection | IR Sensors ![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg) | UV Sensors ![](https://5.imimg.com/data5/AN/CW/MY-22955615/ultrasonic-sensor-module-hc-sr04-500x500.jpg) | PIR Sensors![](https://3.imimg.com/data3/QT/IU/MY-13292813/pir-sensor-500x500-500x500.jpg) |
+Brightness Detection | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdLj623odFeTnIw9Syf4QE5X1Ebkz-6FkppyZ6cRA720v_ZsRM) | ![](http://www.uchidg.com/photo/pt2077592-coated_12mm_10m_ohm_cds_photoconductive_cell_metal_for_electric_circuit.jpg) | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfQraVrXWjJ9S1Q_2YuozK0wZdooBkex5-aXp6J2Z3GaZ7NqT4) | ![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg) |
 Movement | ![](https://www.picclickimg.com/d/l400/pict/222747774968_/LEGO-TANK-TREADS-CUSTOM-BUILT-RUBBER-TRACKS.jpg) | ![](https://5.imimg.com/data5/UY/TD/MY-19357159/ceat-bike-tyre-500x500.jpg) | | |  
 Collection | ![](http://www.plazmatio.com/images/5-%20Arm%20for%20JCb/1.png) |![rff_rff3000](https://user-images.githubusercontent.com/46924054/52710317-0b7f7800-2fb5-11e9-99f2-5d6ccfdc8926.png) | ![news-backhoe-1](https://user-images.githubusercontent.com/46924054/52712040-70d56800-2fb9-11e9-9c02-95e26797515e.jpg) | ![bucket-wheel-excavator-mining-brown-coal-open-pit-mine-95621802](https://user-images.githubusercontent.com/46924054/52712325-3f10d100-2fba-11e9-9fbb-a4042fa3e1b2.jpg) |

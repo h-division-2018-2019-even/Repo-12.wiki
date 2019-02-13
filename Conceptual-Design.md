@@ -3,18 +3,18 @@
 ![screenshot 13](https://user-images.githubusercontent.com/46924054/52715799-60c28600-2fc3-11e9-8c11-554a1948607e.png)
 
 # Main Functions
-1. Obstacle Detection
-2. Brightness Detection
-3. All terrain movable
+1. Detecting obstacles
+2. Detecting brightness
+3. Movement
 4. Collection and Storage 
 
 # User Interaction - System Behavior Table
-### 1. Obstacle Detection
+### 1. Detecting obstacles
 |SR no.| User Interaction | System Behavior |  
 -|-|- 
 |1. | Switch on the obstacle detection mode | The device detects obstacles in the way
 
-### 2. Brightness Detection
+### 2. Detecting brightness
 |SR no.| User Interaction | System Behavior |  
 -|-|-
 |1. | Switch on the brightness detection mode | The device detects the amount of brightness around it

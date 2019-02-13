@@ -1,6 +1,6 @@
 # Black Box
 
-![screenshot 13](https://user-images.githubusercontent.com/46924054/52715065-8058af00-2fc1-11e9-9bcb-aafa3a82efae.png)
+![screenshot 13](https://user-images.githubusercontent.com/46924054/52715799-60c28600-2fc3-11e9-8c11-554a1948607e.png)
 
 # Main Functions
 1. Obstacle Detection

@@ -13,7 +13,7 @@
 |SR no.| User Interaction | System Behavior |  
 -|-|- 
 |1. | Switch on the obstacle detection mode | The device detects obstacles in the way
-
+-|-| The bot moves accordingly
 ### 2. Detecting brightness
 |SR no.| User Interaction | System Behavior |  
 -|-|-

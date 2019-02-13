@@ -48,5 +48,7 @@ Collection | Excavator Arm![](http://www.plazmatio.com/images/5-%20Arm%20for%20J
 # CONCEPTUAL DESIGNS
 
 1) Excavator arm bot : 
+![whatsapp image 2019-02-13 at 11 09 57 pm](https://user-images.githubusercontent.com/46924054/52732186-94aea300-2fe5-11e9-90a2-b9c4085d0ad8.jpeg)
+
 
 

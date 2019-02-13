@@ -33,7 +33,9 @@
 |2. | Instruct the bot to store the collected samples | The device receives the instructions and stores the collected samples
 
 # Morphological Chart
-Parts | Type 1 | Type 2 | Type 3 | Type 4 
--|-|-|-|-
+Parts | Type 1 | Type 2 | Type 3 | Type 4 |
+-|-|-|-|-|
 Obstacle Detection | | | |
-Brightness Detection |  | | | 
+Brightness Detection | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdLj623odFeTnIw9Syf4QE5X1Ebkz-6FkppyZ6cRA720v_ZsRM) | ![](http://www.uchidg.com/photo/pt2077592-coated_12mm_10m_ohm_cds_photoconductive_cell_metal_for_electric_circuit.jpg) | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfQraVrXWjJ9S1Q_2YuozK0wZdooBkex5-aXp6J2Z3GaZ7NqT4) | |
+Movement | ![](https://www.picclickimg.com/d/l400/pict/222747774968_/LEGO-TANK-TREADS-CUSTOM-BUILT-RUBBER-TRACKS.jpg) | ![](https://5.imimg.com/data5/UY/TD/MY-19357159/ceat-bike-tyre-500x500.jpg) | | |  
+Collection | ![](http://www.plazmatio.com/images/5-%20Arm%20for%20JCb/1.png) | | |

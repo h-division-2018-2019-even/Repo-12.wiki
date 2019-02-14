@@ -38,6 +38,11 @@
 # FUNCTION TREE
 ![screenshot 14 _li](https://user-images.githubusercontent.com/46924054/52721644-1f84a300-2fd0-11e9-840a-28ec88097ebc.jpg)
 
+# GLASS BOX
+
+![screenshot 15 _li](https://user-images.githubusercontent.com/46924054/52775177-0bd74c00-3065-11e9-85f7-0a7d7a1a83fd.jpg)
+
+
 
 # Morphological Chart
 Parts | Type 1 | Type 2 | Type 3 | Type 4 |

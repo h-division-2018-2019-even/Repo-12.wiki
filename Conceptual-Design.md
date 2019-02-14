@@ -8,8 +8,6 @@
 3. Movement
 4. Collection and Storage 
 
-# FUNCTION TREE
-![screenshot 14 _li](https://user-images.githubusercontent.com/46924054/52721644-1f84a300-2fd0-11e9-840a-28ec88097ebc.jpg)
 
 
 # User Interaction - System Behavior Table
@@ -36,6 +34,10 @@
 |1. | Instruct the bot to collect the sample | The device receives the instructions 
 -|-| Starts collecting the sample |
 |2. | Instruct the bot to store the collected samples | The device receives the instructions and stores the collected samples
+
+# FUNCTION TREE
+![screenshot 14 _li](https://user-images.githubusercontent.com/46924054/52721644-1f84a300-2fd0-11e9-840a-28ec88097ebc.jpg)
+
 
 # Morphological Chart
 Parts | Type 1 | Type 2 | Type 3 | Type 4 |

@@ -54,4 +54,12 @@ Storage | Plastic Storage ![](https://www.ikea.com/PIAimages/0594331_PE675656_S3
 
 ## 2)Bucket Wheel Excavator Bot
 
+![ns](https://user-images.githubusercontent.com/46924054/52772842-869d6880-305f-11e9-9804-bb98f2d2b998.jpeg)
+
+
+## 3)Suction Excavator
+
+![s](https://user-images.githubusercontent.com/46924054/52772862-97e67500-305f-11e9-8eb5-f598cfe0c4fa.jpeg)
+
+
 

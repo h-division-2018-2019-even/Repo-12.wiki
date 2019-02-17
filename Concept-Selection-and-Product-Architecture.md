@@ -71,10 +71,10 @@ Total | | 0 | 30 | -38 | -47
 
 # LIST OF SUB-FUNCTIONS
 
-1)Control unit
-2)Sensing unit
-3)Locomotive unit
-4)Collecting unit
+1. Control unit
+2. Sensing unit
+3. Locomotive unit
+4. Collecting unit
 
 # System interactions details table
 

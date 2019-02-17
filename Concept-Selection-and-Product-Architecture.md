@@ -70,6 +70,7 @@ Total | | 0 | 30 | -38 | -47
  Use of Standard Parts | 0 | 
 
 # LIST OF SUB-FUNCTIONS
+
 1) Control unit
 2)Sensing unit
 3)Locomotive unit

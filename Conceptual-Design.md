@@ -64,9 +64,10 @@ Storage | Plastic Storage ![](https://www.ikea.com/PIAimages/0594331_PE675656_S3
 ![ns](https://user-images.githubusercontent.com/46924054/52772842-869d6880-305f-11e9-9804-bb98f2d2b998.jpeg)
 
 
-## 3)Suction Excavator
+## 3)Conical digger excavator
 
-![s](https://user-images.githubusercontent.com/46924054/52772949-d11ee500-305f-11e9-9845-d44b0cf8bf62.jpeg)
+![261f6daa-b27b-4c7a-8fae-143d7295de97](https://user-images.githubusercontent.com/46924054/52916014-cdf65400-3300-11e9-8ed5-5e1d7892f7d5.jpg)
+
 
 ## 4)Backhoe Excavator
 

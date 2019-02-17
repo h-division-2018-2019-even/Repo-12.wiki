@@ -68,3 +68,37 @@ Total | | 0 | 30 | -38 | -47
  Portability| 0 | DATUM
  Rugged | 0 | DATUM
  Use of Standard Parts | 0 | 
+
+# System interactions details table
+
+||Subsystem-3|||
+|:---|:---|:---|:---|
+||Subsystem-1|Subsystem-2|Subsystem-4|
+|Energy Interaction|No|No|No|
+|Data Interaction|Yes|Yes|Yes|
+|Material Interaction|Yes|No|No|
+|Spatial Interaction|No|No|NO|
+
+||Subsystem-3|||
+|:---|:---|:---|:---|
+||Subsystem-1|Subsystem-2|Subsystem-4|
+|Energy Interaction|No|No|No|
+|Data Interaction|Yes|Yes|Yes|
+|Material Interaction|Yes|No|No|
+|Spatial Interaction|No|No|NO|
+
+||Subsystem-3|||
+|:---|:---|:---|:---|
+||Subsystem-1|Subsystem-2|Subsystem-4|
+|Energy Interaction|No|No|No|
+|Data Interaction|Yes|Yes|Yes|
+|Material Interaction|Yes|No|No|
+|Spatial Interaction|No|No|NO|
+
+||Subsystem-3|||
+|:---|:---|:---|:---|
+||Subsystem-1|Subsystem-2|Subsystem-4|
+|Energy Interaction|No|No|No|
+|Data Interaction|Yes|Yes|Yes|
+|Material Interaction|Yes|No|No|
+|Spatial Interaction|No|No|NO|

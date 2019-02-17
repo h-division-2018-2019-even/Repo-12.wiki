@@ -19,9 +19,9 @@ User Friendly | 7 | DATUM | ++ | - | --
 Portability | 5 | DATUM | 0 | 0 | 0
 Rugged | 7 | DATUM | + | - | 0
 Use of Standard Parts | 7 | DATUM | 0 | - | -
-+ Score | 0 | 30 | 0 | 0 
-- Score | 0 | 0 | 38 | 47 
-Total | 0 | 30 | -38 | -47 
+Score + |  | 0 | 30 | 0 | 0 |
+Score - | | 0 | 0 | 38 | 47 | 
+Total | | 0 | 30 | -38 | -47 
 
 
 # Justification

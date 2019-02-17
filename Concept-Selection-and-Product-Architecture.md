@@ -15,13 +15,13 @@ Objectives | Weights | Concept 1 | Concept 2 | Concept 3 | Concept 4
 -|-|-|-|-|-
 Mobility | 8 | DATUM | 0 | - | - 
 Collecting Soil | 9 | DATUM | + | - | -- 
-User Friendly | 7 | DATUM | ++ | - | --
+User Friendly | 7 | DATUM | ++ | + | --
 Portability | 5 | DATUM | 0 | 0 | 0
 Rugged | 7 | DATUM | + | - | 0
 Use of Standard Parts | 7 | DATUM | 0 | - | -
 Score + |  | 0 | 30 | 0 | 0 |
-Score - | | 0 | 0 | 38 | 47 | 
-Total | | 0 | 30 | -38 | -47 
+Score - | | 0 | 0 | 24 | 47 | 
+Total | | 0 | 30 | -24 | -47 
 
 
 # Justification
@@ -41,33 +41,33 @@ Total | | 0 | 30 | -38 | -47
  Objective | Score Given | Justification 
  -|-|-
  Mobility | 0 | Both use so there is no much difference 
- Collecting Soil | 0 | 
- User Friendly | 0 | Once you place the excavator and its arm in a desired location it collects soil on it's own 
- Portability| 0 | The weight of both vehicles would almost be the same and hence there is no difference 
- Rugged | 0 | The arm is more stable and hence it is more rugged
+ Collecting Soil | + | It collects all the soil in one click of a butt
+ User Friendly | ++ | Once you place the excavator and its arm in a desired location it collects soil on it's own 
+ Portability| 0 | The weight of both vehicles would almost be the same and hence there is negligible difference with respect to portability 
+ Rugged | + | The arm is more stable and hence it is more rugged
  Use of Standard Parts | 0 | The parts of both these excavators are easily accessible in the market
  
 ### Design Number 3
 
  Objective | Score Given | Justification 
  -|-|-
- Mobility | 0 | DATUM
- Collecting Soil | 0 | DATUM
- User Friendly | 0 | DATUM
- Portability| 0 | DATUM
- Rugged | 0 | DATUM
- Use of Standard Parts | 0 | DATUM
+ Mobility | - | The track wheels make the DATUM more stable 
+ Collecting Soil | - | The amount of soil it collects in one go is lesser 
+ User Friendly | + | It is user friendly because the conveyor stores automatically  
+ Portability| 0 | The weight of both vehicles would almost be the same and hence there is negligible difference with respect to portability
+ Rugged | - | The conveyor attached at the back cannot be trusted in the long run  
+ Use of Standard Parts | - | The driller is not easily accessible in the market 
 
 ### Design Number 4
 
  Objective | Score Given | Justification 
  -|-|-
- Mobility | 0 | DATUM
- Collecting Soil | 0 | DATUM
- User Friendly | 0 | DATUM
- Portability| 0 | DATUM
- Rugged | 0 | DATUM
- Use of Standard Parts | 0 | 
+ Mobility | - | The track wheels present in the DATUM gives it an edge over this design 
+ Collecting Soil | - | It collects a lesser amount of soil when compared to DATUM
+ User Friendly | - | It is easier to operate the DATUM
+ Portability| 0 | The weight of both vehicles would almost be the same and hence there is negligible difference with respect to portability
+ Rugged | - | The driller cannot be trusted in the long run
+ Use of Standard Parts | - | The driller is not easily accessible in the market
 
 # LIST OF SUB-FUNCTIONS
 

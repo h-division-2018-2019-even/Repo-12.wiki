@@ -71,34 +71,26 @@ Total | | 0 | 30 | -38 | -47
 
 # System interactions details table
 
-||Subsystem-3|||
+||Subsystem-1|||
 |:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
+||Subsystem-2|Subsystem-3|Subsystem-4|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
+
+||Subsystem-2|||
+|:---|:---|:---|:---|
+||Subsystem-1|Subsystem-3|Subsystem-4|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
 
 ||Subsystem-3|||
 |:---|:---|:---|:---|
 ||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
-
-||Subsystem-3|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
-
-||Subsystem-3|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|Yes|
-|Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|NO|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||

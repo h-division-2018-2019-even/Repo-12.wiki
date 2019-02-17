@@ -26,7 +26,45 @@ Total | 0 | 30 | -38 | -47
 
 # Justification
 
-Design Idea No. | Objective | Score Given | Justification 
- -|-|-|-
-1 | Mobility | 0 | -
-  |       
+### Design Number 1
+
+ Objective | Score Given | Justification 
+ -|-|-
+ Mobility | 0 | DATUM
+ Collecting Soil | 0 | DATUM
+ User Friendly | 0 | DATUM
+ Portability| 0 | DATUM
+ Rugged | 0 | DATUM
+ Use of Standard Parts | 0 | DATUM
+### Design Number 2
+
+ Objective | Score Given | Justification 
+ -|-|-
+ Mobility | 0 | Both use so there is no much difference 
+ Collecting Soil | 0 | 
+ User Friendly | 0 | Once you place the excavator and its arm in a desired location it collects soil on it's own 
+ Portability| 0 | The weight of both vehicles would almost be the same and hence there is no difference 
+ Rugged | 0 | The arm is more stable and hence it is more rugged
+ Use of Standard Parts | 0 | The parts of both these excavators are easily accessible in the market
+ 
+### Design Number 3
+
+ Objective | Score Given | Justification 
+ -|-|-
+ Mobility | 0 | DATUM
+ Collecting Soil | 0 | DATUM
+ User Friendly | 0 | DATUM
+ Portability| 0 | DATUM
+ Rugged | 0 | DATUM
+ Use of Standard Parts | 0 | DATUM
+
+### Design Number 4
+
+ Objective | Score Given | Justification 
+ -|-|-
+ Mobility | 0 | DATUM
+ Collecting Soil | 0 | DATUM
+ User Friendly | 0 | DATUM
+ Portability| 0 | DATUM
+ Rugged | 0 | DATUM
+ Use of Standard Parts | 0 | 

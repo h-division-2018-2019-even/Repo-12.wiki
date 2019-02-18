@@ -73,6 +73,12 @@ Total | | 0 | 30 | -24 | -47
 
 Design 2 : Bucket wheel Excavator
 ![ns](https://user-images.githubusercontent.com/46924054/52772842-869d6880-305f-11e9-9804-bb98f2d2b998.jpeg)
+
+# Clustering of sub-functions and functions into sub-systems in glass box
+
+![hhh](https://user-images.githubusercontent.com/46924054/52956460-43236100-33b5-11e9-8c80-3fcf1aa57de2.png)
+
+
 # LIST OF SUB-FUNCTIONS
 
 1. Control unit

@@ -99,7 +99,7 @@ Design 2 : Bucket wheel Excavator
 |Energy Interaction| 1 | 1 | 1 |
 |Data Interaction| 1 | 1 | 1 |
 |Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction|  |  |  |
+|Spatial Interaction| 0 | 1 | 0 |
 
 ### Justification
 The control unit transfers electric power to all the other sub systems. The control unit transfers data like the arduino code to the sensing unit.It transfers the commands read by the arduino to the different parts involved in locomotion and also to rotate the digger and the conveyor belt of the collection unit.
@@ -110,7 +110,7 @@ The control unit transfers electric power to all the other sub systems. The cont
 |Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| 1 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction|  |  |  |
+|Spatial Interaction| 0 | 0 | 1 |
 
 ### Justification
 
@@ -123,7 +123,7 @@ When the sensing unit identifies an obstacle it transfers the information to the
 |Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| 0 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction|  |  |  |
+|Spatial Interaction| 1 | 0 | 0 |
 
 ### Justification
 
@@ -136,7 +136,7 @@ There will be no energy,data or material transfer locomotive unit and the other 
 |Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| 0 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction|  |  |  |
+|Spatial Interaction| 0 | 0 | 1 |
 
 ### Justification
 

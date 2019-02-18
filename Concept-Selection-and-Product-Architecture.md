@@ -69,6 +69,9 @@ Total | | 0 | 30 | -24 | -47
  Rugged | - | The driller cannot be trusted in the long run
  Use of Standard Parts | - | The driller is not easily accessible in the market
 
+Selected Design 
+
+Design 2 : Bucket wheel Excavator
 # LIST OF SUB-FUNCTIONS
 
 1. Control unit
@@ -81,7 +84,7 @@ Total | | 0 | 30 | -24 | -47
 ||Subsystem-1|||
 |:---|:---|:---|:---|
 ||Subsystem-2|Subsystem-3|Subsystem-4|
-|Energy Interaction||||
+|Energy Interaction| A |||
 |Data Interaction||||
 |Material Interaction||||
 |Spatial Interaction||||

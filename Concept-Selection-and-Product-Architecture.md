@@ -120,22 +120,24 @@ When the sensing unit identifies an obstacle it transfers the information to the
 ||Locomotive Unit|||
 |:---|:---|:---|:---|
 ||Control Unit|Sensing Unit|Collection Unit|
-|Energy Interaction| 1 | 0 | 0 |
-|Data Interaction| 1 | 1 | 0 |
+|Energy Interaction| 0 | 0 | 0 |
+|Data Interaction| 0 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |
 |Spatial Interaction|  |  |  |
 
 ### Justification
 
-
+There will be no energy,data or material transfer locomotive unit and the other sub systems.
 
 ### Collection Unit
 
 ||Control Unit|Sensing Unit|Locomotive Unit|
 |:---|:---|:---|:---|
-|Energy Interaction| 1 | 0 | 0 |
-|Data Interaction| 1 | 0 | 0 |
+|Energy Interaction| 0 | 0 | 0 |
+|Data Interaction| 0 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |
 |Spatial Interaction|  |  |  |
 
 ### Justification
+
+There will be no energy,data or material transfer locomotive unit and the other sub systems but the collection unit will transfer material to the storage provided. Hence , there is material interaction between collection unit and storage unit.

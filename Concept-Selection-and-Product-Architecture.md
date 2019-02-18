@@ -92,9 +92,9 @@ Design 2 : Bucket wheel Excavator
 
 # System interactions details table
 
-### Subsystem-1
+### Control Unit
 
-||Subsystem-2|Subsystem-3|Subsystem-4|
+||Sensing Unit|Locomotive Unit|Collection Unit|
 |:---|:---|:---|:---|
 |Energy Interaction| 1 | 1 | 1 |
 |Data Interaction| 1 | 1 | 1 |
@@ -104,9 +104,9 @@ Design 2 : Bucket wheel Excavator
 ### Justification
 The control unit transfers electric power to all the other sub systems. The control unit transfers data like the arduino code to the sensing unit.It transfers the commands read by the arduino to the different parts involved in locomotion and also to rotate the digger and the conveyor belt of the collection unit.
 
-||Subsystem-2|||
+||Sensing Unit|||
 |:---|:---|:---|:---|
-||Subsystem-1|Subsystem-3|Subsystem-4|
+||Control Unit|Locomotive Unit|Collection Unit|
 |Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| 1 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |
@@ -114,12 +114,12 @@ The control unit transfers electric power to all the other sub systems. The cont
 
 ### Justification
 
-When the sensing unit identifies an obstacle or deficiency of light it transfers the data to the control unit.
+When the sensing unit identifies an obstacle it transfers the information to the control unit.
 
 
-||Subsystem-3|||
+||Locomotive Unit|||
 |:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-4|
+||Control Unit|Sensing Unit|Collection Unit|
 |Energy Interaction| 1 | 0 | 0 |
 |Data Interaction| 1 | 1 | 0 |
 |Material Interaction| 0 | 0 | 0 |
@@ -127,9 +127,11 @@ When the sensing unit identifies an obstacle or deficiency of light it transfers
 
 ### Justification
 
-### Subsystem-4
 
-||Subsystem-1|Subsystem-2|Subsystem-3|
+
+### Collection Unit
+
+||Control Unit|Sensing Unit|Locomotive Unit|
 |:---|:---|:---|:---|
 |Energy Interaction| 1 | 0 | 0 |
 |Data Interaction| 1 | 0 | 0 |

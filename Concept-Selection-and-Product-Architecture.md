@@ -41,7 +41,7 @@ Total | | 0 | 30 | -24 | -47
  Objective | Score Given | Justification 
  -|-|-
  Mobility | 0 | Both use so there is no much difference 
- Collecting Soil | + | It collects all the soil in one click of a butt
+ Collecting Soil | + | It collects all the soil in one click of a button
  User Friendly | ++ | Once you place the excavator and its arm in a desired location it collects soil on it's own 
  Portability| 0 | The weight of both vehicles would almost be the same and hence there is negligible difference with respect to portability 
  Rugged | + | The arm is more stable and hence it is more rugged

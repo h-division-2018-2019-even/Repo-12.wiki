@@ -72,6 +72,7 @@ Total | | 0 | 30 | -24 | -47
 Selected Design 
 
 Design 2 : Bucket wheel Excavator
+![ns](https://user-images.githubusercontent.com/46924054/52772842-869d6880-305f-11e9-9804-bb98f2d2b998.jpeg)
 # LIST OF SUB-FUNCTIONS
 
 1. Control unit
@@ -81,26 +82,27 @@ Design 2 : Bucket wheel Excavator
 
 # System interactions details table
 
-||Subsystem-1|||
-|:---|:---|:---|:---|
+### Subsystem-1
+
 ||Subsystem-2|Subsystem-3|Subsystem-4|
-|Energy Interaction| A |||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|:---|:---|:---|:---|
+|Energy Interaction| 1 | 1 | 1 |
+|Data Interaction| 1 | 1 | 1 |
+|Material Interaction| 0 | 0 | 0 |
+|Spatial Interaction|  |  |  |
 
 ||Subsystem-2|||
 |:---|:---|:---|:---|
 ||Subsystem-1|Subsystem-3|Subsystem-4|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction| 1 | 0 | 0 |
+|Data Interaction| 1 | 1 | 0 |
+|Material Interaction| 0 | 0 | 0 |
+|Spatial Interaction|  |  |  |
 
 ||Subsystem-3|||
 |:---|:---|:---|:---|
 ||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction| 1 | 0 | 0 |
+|Data Interaction| 1 | 1 | 0 |
+|Material Interaction| 0 | 0 | 0 |
+|Spatial Interaction|  |  |  |

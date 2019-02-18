@@ -69,7 +69,7 @@ Total | | 0 | 30 | -24 | -47
  Rugged | - | The driller cannot be trusted in the long run
  Use of Standard Parts | - | The driller is not easily accessible in the market
 
-Selected Design 
+# Selected Design 
 
 Design 2 : Bucket wheel Excavator
 ![ns](https://user-images.githubusercontent.com/46924054/52772842-869d6880-305f-11e9-9804-bb98f2d2b998.jpeg)
@@ -79,6 +79,16 @@ Design 2 : Bucket wheel Excavator
 2. Sensing unit
 3. Locomotive unit
 4. Collecting unit
+
+# FUNCTIONAL TREE vs. COMPONENT HIERARCHY
+
+## FUNCTIONAL TREE
+
+![screenshot 14 _li](https://user-images.githubusercontent.com/46924054/52721644-1f84a300-2fd0-11e9-840a-28ec88097ebc.jpg)
+
+## COMPONENT HIERARCHY
+
+
 
 # System interactions details table
 

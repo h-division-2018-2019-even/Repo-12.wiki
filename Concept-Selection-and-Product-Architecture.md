@@ -110,9 +110,10 @@ Design 2 : Bucket wheel Excavator
 ### Justification
 The control unit transfers electric power to all the other sub systems. The control unit transfers data like the arduino code to the sensing unit.It transfers the commands read by the arduino to the different parts involved in locomotion and also to rotate the digger and the conveyor belt of the collection unit.
 
-||Sensing Unit|||
-|:---|:---|:---|:---|
+### Sensing Unit
+
 ||Control Unit|Locomotive Unit|Collection Unit|
+|:---|:---|:---|:---|
 |Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| 1 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |
@@ -123,9 +124,10 @@ The control unit transfers electric power to all the other sub systems. The cont
 When the sensing unit identifies an obstacle it transfers the information to the control unit.
 
 
-||Locomotive Unit|||
-|:---|:---|:---|:---|
+### Locomotive Unit
+
 ||Control Unit|Sensing Unit|Collection Unit|
+|:---|:---|:---|:---|
 |Energy Interaction| 0 | 0 | 0 |
 |Data Interaction| 0 | 0 | 0 |
 |Material Interaction| 0 | 0 | 0 |

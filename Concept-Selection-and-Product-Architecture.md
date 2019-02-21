@@ -98,54 +98,8 @@ Total | | 0 | 30 | -24 | -47
 
 # System interactions details table
 
-### Control Unit
+### Sensing and Locomotion Unit
 
-||Sensing Unit|Locomotive Unit|Collection Unit|
-|:---|:---|:---|:---|
-|Energy Interaction| 1 | 1 | 1 |
-|Data Interaction| 1 | 1 | 1 |
-|Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction| 1 | 1 | 1 |
-
-### Justification
-The control unit transfers electric power to all the other sub systems. The control unit transfers data like the arduino code to the sensing unit.It transfers the commands read by the arduino to the different parts involved in locomotion and also to rotate the digger and the conveyor belt of the collection unit. The sensors in sensing unit are connected to control unit using wires.The motors of locomotive unit are connected to control unit using wires.The motors of collection unit  are connected to control unit using wires.
-
-### Sensing Unit
-
-||Control Unit|Locomotive Unit|Collection Unit|
-|:---|:---|:---|:---|
-|Energy Interaction| 1 | 0 | 0 |
-|Data Interaction| 1 | 0 | 0 |
-|Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction| 1 | 0 | 0 |
-
-### Justification
-
-Electrical energy is transferred from sensing unit to  control unit. When the sensing unit identifies an obstacle it transfers the information to the control unit. The sensors in sensing unit are connected to control unit using wires.
-
-
-### Locomotive Unit
-
-||Control Unit|Sensing Unit|Collection Unit|
-|:---|:---|:---|:---|
-|Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 0 | 0 | 0 |
-|Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction| 1 | 0 | 0 |
-
-### Justification
-
-The motors of locomotive unit are connected to control unit using wires.
-
-### Collection Unit
-
-||Control Unit|Sensing Unit|Locomotive Unit|
-|:---|:---|:---|:---|
-|Energy Interaction| 0 | 0 | 0 |
-|Data Interaction| 0 | 0 | 0 |
-|Material Interaction| 0 | 0 | 0 |
-|Spatial Interaction| 1 | 0 | 0 |
-
-### Justification
-
-The motors of collection unit are connected to control unit using wires.
+ | Collection Unit |
+- | - |
+Energy Interaction |  

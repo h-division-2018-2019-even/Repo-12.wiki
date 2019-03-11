@@ -6,6 +6,6 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 2 | Belt tyre | Rubber | Elastic | 1 | -
 | 3 | DC Gear Motor | 12 | - | - | - |
 
-#SUBSYSTEM CHART
+# SUBSYSTEM CHART
 
 ![Screenshot (20)_LI](https://user-images.githubusercontent.com/46924054/54097349-b4af6780-43d5-11e9-9b29-b85182e6bd62.jpg)

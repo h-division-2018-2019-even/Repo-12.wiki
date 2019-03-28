@@ -8,7 +8,7 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 4 | Gear | - | - | - | - |
 | 5 | Aluminium sheet | Aluminium | - | - | Cutting and bending |
 | 6 | Wheels | Plastic and rubber | - | 4 | - |
-| 7 | Circuit covering | Acrylic sheet | - | 27.5 x 17 cm | Cutting |
+| 7 | Circuit covering | Foam sheet | - | 27.5 x 17 cm | Cutting |
 | 8 | battery | - |  | 1 | - |
 
 

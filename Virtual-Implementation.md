@@ -10,8 +10,9 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 4 | Gear | - | - | 2 | - |
 | 5 | Bucket | Aluminium | - | 6 | Cutting and bending |
 | 6 | Relay Channel | - | 2 | -
-| 7 | L-Clamp | Steel | 1 inch | 2 | -
+| 7 | L-Clamp | Steel | 1 inch | 3 | -
 | 8 | M 3 Bolt | - | 10 mm | 16 | -
+| 9 | Nut | - | 4 mm | 16 | -
 
 # SUBSYSTEM CHART
 

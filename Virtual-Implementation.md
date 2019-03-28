@@ -1,4 +1,7 @@
+Subsystem 1
+
 # Bill of materials
+
 Sl No. | Part Name | Material with which the part is made up of | Description about part | Quantity required | Fabrication Process
 | - | - | - | - | - | - |
 | 1 | Conveyor Case | Acrylic Sheet | Tough high tensile strength | 1 | Cutting and bending 
@@ -15,7 +18,7 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 12 | Ring | Acrylic Sheet | 6 cm outer radius 5.5 cm inner radius | 1 | Cutting 
 | 13 | L Clamp | Steel | 1/2 inch | 12 | -
 | 14 | High speed Dc Motor | - | - | 3
-
+| 15 | 2 - Channel Relay | - | - | 4 |   
 
 # SUBSYSTEM CHART
 

@@ -1,4 +1,4 @@
-# Subsystem 2
+# Collection
 
 # Bill of materials
 

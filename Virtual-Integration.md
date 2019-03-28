@@ -21,3 +21,7 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 13 | L Clamp | Steel | 1/2 inch | 12 | -
 | 14 | High speed Dc Motor | - | - | 3
 | 15 | 2 - Channel Relay | - | - | 4 |
+
+# Flow Chart 
+
+![Screenshot (20)_LI](https://user-images.githubusercontent.com/46924054/54097349-b4af6780-43d5-11e9-9b29-b85182e6bd62.jpg)

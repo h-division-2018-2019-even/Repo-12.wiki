@@ -1,20 +1,20 @@
 # Bill of materials
-## 
 Sl No. | Part Name | Material with which the part is made up of | Description about part | Quantity required | Fabrication Process
 | - | - | - | - | - | - |
 | 1 | Conveyor Case | Acrylic Sheet | Tough high tensile strength | 1 | Cutting and bending 
 | 2 | Belt tyre | Rubber | Elastic | 1 | -
-| 3 | DC Gear Motor | - | 12 volt | 2 | - |
+| 3 | DC Gear Motor | - | 12 volt | 1 | - |
 | 4 | Gear | - | - | 2 | - |
 | 5 | Bucket | Aluminium | - | 6 | Cutting and bending |
 | 6 | Wheels | Plastic and rubber | - | 4 | - |
-| 7 | Circuit covering | Foam sheet | - | 27.5 x 17 cm | Cutting |
+| 7 | Circuit covering | Foam sheet |23 x 17 | - | Cutting |
 | 8 | Battery | - |  | 1 | - |
 | 9 | IR Sensor | - | Detects Obstacle | 1 | -
 | 10 | Supporter | Acrylic Sheet | 9 x 2 | 2 | Cutting
 | 11 | Disc | Acrylic Sheet | 6 cm radius  |1 | Cutting
 | 12 | Ring | Acrylic Sheet | 6 cm outer radius 5.5 cm inner radius | 1 | Cutting 
-
+| 13 | L Clamp | Steel | 1/2 inch | 12 | -
+| 14 | High speed Dc Motor | - | - | 3
 
 
 # SUBSYSTEM CHART

@@ -1,6 +1,6 @@
 # Bill of materials
 ## 
-Sl No. | Part Name | Material with which the part is made up of | Description about part | Quantity required | Fabricatiom Process
+Sl No. | Part Name | Material with which the part is made up of | Description about part | Quantity required | Fabrication Process
 | - | - | - | - | - | - |
 | 1 | Conveyor Case | Acrylic Sheet | Tough high tensile strength | 1 | Cutting and bending 
 | 2 | Belt tyre | Rubber | Elastic | 1 | -
@@ -9,6 +9,7 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 5 | Aluminium sheet | Aluminium | - | - | Cutting and bending |
 | 6 | Wheels | Plastic and rubber | - | 4 | - |
 | 7 | Circuit covering | Acrylic sheet | - | 27.5 x 17 cm | Cutting |
+| 8 | battery | - |  | 1 | - |
 
 
 

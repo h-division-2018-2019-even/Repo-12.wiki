@@ -18,9 +18,17 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 10 | Supporter | Acrylic Sheet | 9 x 2 | 2 | Cutting
 | 11 | Disc | Acrylic Sheet | 6 cm radius  |1 | Cutting
 | 12 | Ring | Acrylic Sheet | 6 cm outer radius 5.5 cm inner radius | 1 | Cutting 
-| 13 | L Clamp | Steel | 1/2 inch | 12 | -
+| 13 | L Clamp | Steel | 1/2 inch | 3 | -
 | 14 | High speed Dc Motor | - | - | 3
 | 15 | 2 - Channel Relay | - | - | 4 |
+| 16 | Hollow aluminium cylinder | - | - | 1
+| 17 | M 6 Bolt |  | 100 mm | 1
+| 18 | Nut | | 4 mm | 16
+| 19 | M 3 Bolt | | 10 mm | 16 | 
+| 20 | M 4 Bolt | | 20 mm | 3 | 
+| 21 | Nut | | 5 mm | 3 |
+| 22 | DC motor Clamp | | | 4
+| 23 | L Clamp | Steel | 1 inch | 2 | -
 
 # Flow Chart 
 

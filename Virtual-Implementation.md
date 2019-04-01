@@ -12,11 +12,12 @@ Sl.No | Part Name |  Material with which the part is made up of | Description ab
 ![](https://github.com/h-division-2018-2019-even/Repo-12/blob/master/Screenshot%20(4).png)
 
 # Circuit Diagram
+![](https://github.com/h-division-2018-2019-even/Repo-12/blob/master/Circuit%20.jpg)
 
 
 
 
-
+# SubSystem 2 : Collection
 # Bill of materials
 
 Sl No. | Part Name | Material with which the part is made up of | Description about part | Quantity required | Fabrication Process

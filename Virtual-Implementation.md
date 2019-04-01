@@ -9,6 +9,10 @@ Sl.No | Part Name |  Material with which the part is made up of | Description ab
 | 5 | IR sensor | ---- | ---- | 1 |
 
 # Subsystem Chart
+![](https://github.com/h-division-2018-2019-even/Repo-12/blob/master/Screenshot%20(4).png)
+
+# Circuit Diagram
+
 
 
 

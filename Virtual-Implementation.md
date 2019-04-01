@@ -1,4 +1,16 @@
-# Subsystem  2:Collection
+# Subsystem 1 : Locomotion
+# Bill of Materials
+Sl.No | Part Name |  Material with which the part is made up of | Description about the part | Quantity required | Fabrication Process
+| - | - | - | - | - | - |
+| 1 | Caterpillar Track | Polymer | Easy to move in mud and sand | 2 |
+| 2 | DC Motors (60 rpm) | ---- | High Torque | 4 |
+| 3 | 2 Channel Relay | ---- | ---- | 4 |
+| 4 | Chassis | Metal | Supports the Main body | 1 |
+| 5 | IR sensor | ---- | ---- | 1 |
+
+# Subsystem Chart
+
+
 
 # Bill of materials
 

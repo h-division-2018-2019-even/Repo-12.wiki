@@ -13,6 +13,8 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 | 7 | L-Clamp | Steel | 1 inch | 3 | -
 | 8 | M 3 Bolt | - | 10 mm | 16 | -
 | 9 | Nut | - | 4 mm | 16 | -
+| 10 | M 4 Bolt | | 20 mm | 3 | 
+| 11 | Nut | | 5 mm | 3 |
 
 # 3-D Model
 ![Screenshot (22)](https://user-images.githubusercontent.com/46924054/55145751-5f12e300-5169-11e9-85c7-8d4a58332849.png)

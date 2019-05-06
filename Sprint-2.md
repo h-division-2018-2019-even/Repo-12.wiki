@@ -45,3 +45,9 @@
 # CODE
 
 https://github.com/h-division-2018-2019-even/Repo-12/blob/master/EXCAVATION
+
+## Excavation
+![WhatsApp Image 2019-05-06 at 9 26 41 AM](https://user-images.githubusercontent.com/46969448/57206244-f6c5e580-6fe1-11e9-9ae6-f42b49d22cff.jpeg)
+
+
+![WhatsApp Image 2019-05-06 at 9 14 45 AM](https://user-images.githubusercontent.com/46969448/57206245-f9283f80-6fe1-11e9-8b15-87377c17adfd.jpeg)

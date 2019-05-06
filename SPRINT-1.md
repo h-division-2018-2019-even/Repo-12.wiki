@@ -1,0 +1,20 @@
+# FABRICATION PLAN
+
+1. Chasis 28*17.5 cm
+2. 2 motor clamps
+3. 2 relays
+4. 2-60 rpm motors
+5. 4 wheels
+6. 2 dummy shafts
+7. Nut and bolts
+
+# INTERACTION ASPECTS
+
+* Data Interaction
+1. Program from Arduino IDE to Arduino Mega 2560.
+2. MIT app to Bluetooth.
+3. Bluetooth to Arduino Mega 2560.
+4. Arduino Mega 2560 to Components.
+* Energy Interaction
+1. Power Bank of 5V to Arduino Mega 2560.
+2. 12V battery to motor.

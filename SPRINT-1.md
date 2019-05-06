@@ -2,7 +2,7 @@
 
 1. Chasis 28*17.5 cm
 2. 2 motor clamps
-3. 2 relays
+3. 1-4 channel relay
 4. 2-60 rpm motors
 5. 4 wheels
 6. 2 dummy shafts

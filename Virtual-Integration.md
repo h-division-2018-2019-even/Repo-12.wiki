@@ -33,3 +33,6 @@ Sl No. | Part Name | Material with which the part is made up of | Description ab
 # Flow Chart 
 
 ![Screenshot (20)_LI](https://user-images.githubusercontent.com/46924054/54097349-b4af6780-43d5-11e9-9b29-b85182e6bd62.jpg)
+
+# 3-D Model
+![Screenshot (24)](https://user-images.githubusercontent.com/46924054/57206534-1e1db200-6fe4-11e9-875c-83e61e9973e1.png)
